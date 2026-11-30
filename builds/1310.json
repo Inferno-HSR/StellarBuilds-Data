@@ -2,7 +2,72 @@
   "schemaVersion": 1,
   "characterId": "1310",
   "name": "Firefly",
+  "role": "BREAK_MAIN_DPS",
   "revision": 1,
   "lastUpdated": "2026-11-30",
-  "builds": []
+
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "119",
+        "pieces": 4,
+        "priority": 1
+      }
+    ],
+
+    "planarSets": [
+      {
+        "setId": "316",
+        "pieces": 2,
+        "priority": 1
+      }
+    ],
+
+    "mainStats": {
+      "BODY": "ATK_PERCENT",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "ATK_PERCENT",
+      "LINK_ROPE": "BREAK_EFFECT"
+    },
+
+    "substatPriority": [
+      "SPD",
+      "BREAK_EFFECT",
+      "ATK_PERCENT"
+    ],
+
+    "lightCones": [
+      {
+        "lightConeId": "23025",
+        "priority": 1
+      },
+      {
+        "lightConeId": "24000",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21042",
+        "priority": 3
+      }
+    ],
+
+    "statTargets": [
+      {
+        "stat": "SPD",
+        "target": 210,
+        "condition": "IN_COMBAT"
+      },
+      {
+        "stat": "BREAK_EFFECT",
+        "target": 250,
+        "condition": "OUT_OF_COMBAT"
+      }
+    ],
+
+    "notes": [
+      "Prioritize Break Effect for Super Break damage.",
+      "Reach the desired Speed breakpoint.",
+      "ATK contributes to Firefly's Break Effect through her traces."
+    ]
+  }
 }
