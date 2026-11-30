@@ -1,8 +1,11 @@
 {
   "schemaVersion": 1,
-  "databaseVersion": 1,
+  "databaseVersion": 2,
   "lastUpdated": "2026-11-30",
-  "characters": [
-    "1310"
-  ]
+  "characters": {
+    "1310": {
+      "file": "builds/1310.json",
+      "revision": 1
+    }
+  }
 }
