@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1413",
+  "name": "Anaxa",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-01",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "131",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "109",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "303",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "ATK_PERCENT",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23041",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23035",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21040",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21015",
+        "priority": 4
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "minTarget": 134.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 80.0,
+        "minTarget": 80.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 160.0,
+        "minTarget": 160.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ATK",
+        "target": 3000.0,
+        "minTarget": 3000.0,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Primary source: Prydwen Anaxa guide, checked 2026-12-01; last updated May 31, 2026.",
+      "Light Cone ranking: Life Should Be Cast to Flames S1 (117%); Into the Unreachable Veil S1 (115.12%); The Great Cosmic Enterprise S5 (100%); Today Is Another Peaceful Day S5 (99.57%); Before Dawn S1 (98.68%). Confirm Light Cone IDs against the installed StarRailRes data before publishing.",
+      "Relic ranking: As Navigator Isee Sees It (114.34%) for main DPS; Wavestrider Captain (109.59%) for main DPS with allies who can target Anaxa; Genius of Brilliant Stars (100.02%); Scholar Lost in Erudition (100%).",
+      "Planar: Izumo Gensei and Takama Divine Realm is the top general recommendation when paired with another Erudition unit; Rutilant Arena is also a commonly used alternative. Verify planar set IDs before publishing.",
+      "Main stats: CRIT Rate >= CRIT DMG Body; SPD or ATK% Feet; ATK% or Wind DMG Sphere; ATK% > Energy Regeneration Rope.",
+      "Substats: SPD until desired breakpoint > CRIT Rate > CRIT DMG > ATK%.",
+      "Anaxa is a flexible DPS/support; build depends on whether he is played as the primary damage dealer or as a support for another Erudition DPS."
+    ]
+  }
+}
