@@ -3,17 +3,17 @@
   "characterId": "1015",
   "name": "Archer",
   "role": "MAIN_DPS",
-  "revision": 1,
+  "revision": 2,
   "lastUpdated": "2026-12-01",
   "recommendedBuild": {
     "relicSets": [
       {
-        "setId": "108",
+        "setId": "131",
         "pieces": 4,
         "priority": 1
       },
       {
-        "setId": "131",
+        "setId": "108",
         "pieces": 4,
         "priority": 2
       },
@@ -23,9 +23,14 @@
         "priority": 3
       },
       {
-        "setId": "122",
+        "setId": "126",
         "pieces": 4,
         "priority": 4
+      },
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 5
       }
     ],
     "planarSets": [
@@ -62,7 +67,7 @@
         "priority": 1
       },
       {
-        "lightConeId": "23050",
+        "lightConeId": "23046",
         "priority": 2
       },
       {
@@ -72,6 +77,14 @@
       {
         "lightConeId": "24001",
         "priority": 4
+      },
+      {
+        "lightConeId": "21062",
+        "priority": 5
+      },
+      {
+        "lightConeId": "21003",
+        "priority": 6
       }
     ],
     "statTargets": [
@@ -108,6 +121,7 @@
       }
     ],
     "notes": [
+      "Prydwen source: live character build guide checked 2026-12-01. Item names and ranking order follow the guide; item IDs were resolved against the uploaded StarRailRes relic_sets(3).json and light_cones(3).json files.",
       "Primary source: Prydwen Archer guide, checked 2026-12-01; last updated May 31, 2026.",
       "Light Cone ranking: The Finale of a Lie S1 (120.47%); The Hell Where Ideals Burn S1 (113%); Baptism of Pure Thought S1 (101.80%); Cruising in the Stellar Sea S5 (100%); See You at the End S5 (96.16%); Only Silence Remains S5 (95%).",
       "Relic ranking: As Navigator Isee Sees It (104.40%) is a competitive option, especially if DEF shred is capped or enemies are not Quantum-weak; Genius of Brilliant Stars (100%) is the best option against Quantum-weak enemies; Poet of Mourning Collapse (98.94%); Wavestrider Captain (98.58%).",

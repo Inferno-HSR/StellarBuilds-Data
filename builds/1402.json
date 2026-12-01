@@ -3,7 +3,7 @@
   "characterId": "1402",
   "name": "Aglaea",
   "role": "MAIN_DPS",
-  "revision": 2,
+  "revision": 3,
   "lastUpdated": "2026-12-01",
   "recommendedBuild": {
     "relicSets": [
@@ -20,27 +20,27 @@
       {
         "setId": "109",
         "pieces": 2,
-        "priority": 2
+        "priority": 3
       },
       {
         "setId": "102",
         "pieces": 2,
-        "priority": 2
+        "priority": 4
       },
       {
         "setId": "116",
         "pieces": 2,
-        "priority": 2
+        "priority": 5
       },
       {
         "setId": "120",
         "pieces": 2,
-        "priority": 2
+        "priority": 6
       },
       {
         "setId": "102",
         "pieces": 4,
-        "priority": 3
+        "priority": 7
       }
     ],
     "planarSets": [
@@ -58,11 +58,6 @@
         "setId": "311",
         "pieces": 2,
         "priority": 3
-      },
-      {
-        "setId": "321",
-        "pieces": 2,
-        "priority": 4
       }
     ],
     "mainStats": {
@@ -91,12 +86,8 @@
         "priority": 3
       },
       {
-        "lightConeId": "21052",
-        "priority": 4
-      },
-      {
         "lightConeId": "21051",
-        "priority": 5
+        "priority": 4
       }
     ],
     "statTargets": [
@@ -142,6 +133,7 @@
       }
     ],
     "notes": [
+      "Prydwen source: live character build guide checked 2026-12-01. Item names and ranking order follow the guide; item IDs were resolved against the uploaded StarRailRes relic_sets(3).json and light_cones(3).json files.",
       "Primary source: Prydwen Aglaea guide, checked 2026-12-01. Guide last updated May 31, 2026.",
       "Light Cone ranking: Time Woven Into Gold S1 (121.94%); Sweat Now, Cry Less S5 (108.85%); Reminiscence S5 (100.90%); Sweat Now, Cry Less S1 (100%); Geniuses' Greetings S5 (97.82%). The current DTO stores only Light Cone ID and priority, so the duplicate S1/S5 ranking entries share one ID; the S1/S5 distinction is preserved here.",
       "Relic ranking: 4-piece Hero of Triumphant Song (100%); 2-piece Scholar Lost in Erudition + 2-piece flex (94.31%); 4-piece Musketeer of Wild Wheat (93.71%).",

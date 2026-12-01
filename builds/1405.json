@@ -3,7 +3,7 @@
   "characterId": "1405",
   "name": "Anaxa",
   "role": "MAIN_DPS",
-  "revision": 1,
+  "revision": 2,
   "lastUpdated": "2026-12-01",
   "recommendedBuild": {
     "relicSets": [
@@ -13,14 +13,19 @@
         "priority": 1
       },
       {
-        "setId": "108",
+        "setId": "126",
         "pieces": 4,
         "priority": 2
       },
       {
-        "setId": "122",
+        "setId": "108",
         "pieces": 4,
         "priority": 3
+      },
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 4
       }
     ],
     "planarSets": [
@@ -63,6 +68,10 @@
       {
         "lightConeId": "21034",
         "priority": 4
+      },
+      {
+        "lightConeId": "23010",
+        "priority": 5
       }
     ],
     "statTargets": [
@@ -92,6 +101,7 @@
       }
     ],
     "notes": [
+      "Prydwen source: live character build guide checked 2026-12-01. Item names and ranking order follow the guide; item IDs were resolved against the uploaded StarRailRes relic_sets(3).json and light_cones(3).json files.",
       "Primary source: Prydwen Anaxa guide, checked 2026-12-01; last updated May 31, 2026.",
       "Light Cone ranking: Life Should Be Cast to Flames S1 (117%); Into the Unreachable Veil S1 (115.12%); The Great Cosmic Enterprise S5 (100%); Today Is Another Peaceful Day S5 (99.57%); Before Dawn S1 (98.68%). Confirm Light Cone IDs against the installed StarRailRes data before publishing.",
       "Relic ranking: As Navigator Isee Sees It (114.34%) for main DPS; Wavestrider Captain (109.59%) for main DPS with allies who can target Anaxa; Genius of Brilliant Stars (100.02%); Scholar Lost in Erudition (100%).",

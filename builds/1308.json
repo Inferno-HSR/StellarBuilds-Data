@@ -3,7 +3,7 @@
   "characterId": "1308",
   "name": "Acheron",
   "role": "MAIN_DPS",
-  "revision": 2,
+  "revision": 3,
   "lastUpdated": "2026-12-01",
   "recommendedBuild": {
     "relicSets": [
@@ -109,6 +109,7 @@
       }
     ],
     "notes": [
+      "Prydwen source: live character build guide checked 2026-12-01. Item names and ranking order follow the guide; item IDs were resolved against the uploaded StarRailRes relic_sets(3).json and light_cones(3).json files.",
       "Primary source: Prydwen Acheron guide, checked 2026-12-01. Guide last updated November 28, 2026.",
       "Light Cone ranking: Along the Passing Shore S1 (105.80%); Holiday Thermae Escapade S5 (101.80%); Boundless Choreo S5 (100%); Good Night and Sleep Well S5 (96.63%).",
       "Relic ranking: 4-piece Eagle of Twilight Line (100%); 4-piece Pioneer Diver of Dead Waters (88.87%). Prydwen notes Pioneer can be the higher personal-damage option, while Eagle can provide more turns through its action advance.",

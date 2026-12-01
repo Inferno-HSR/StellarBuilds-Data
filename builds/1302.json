@@ -3,7 +3,7 @@
   "characterId": "1302",
   "name": "Argenti",
   "role": "MAIN_DPS",
-  "revision": 1,
+  "revision": 2,
   "lastUpdated": "2026-12-01",
   "recommendedBuild": {
     "relicSets": [
@@ -72,6 +72,10 @@
       {
         "lightConeId": "24004",
         "priority": 5
+      },
+      {
+        "lightConeId": "21020",
+        "priority": 6
       }
     ],
     "statTargets": [
@@ -115,6 +119,7 @@
       }
     ],
     "notes": [
+      "Prydwen source: live character build guide checked 2026-12-01. Item names and ranking order follow the guide; item IDs were resolved against the uploaded StarRailRes relic_sets(3).json and light_cones(3).json files.",
       "Primary source: Prydwen Argenti guide, checked 2026-12-01; last updated May 31, 2026.",
       "Light Cone ranking: Into the Unreachable Veil S1 (115.65%); An Instant Before A Gaze S1 (106.27%); Today Is Another Peaceful Day S5 (100%); Night on the Milky Way S1 (97.18%); Eternal Calculus S5 (97%); Geniuses' Repose S5 (95.77%). Verify IDs against installed Light Cone data.",
       "Relic ranking: Scholar Lost in Erudition (100%); Champion of Streetwise Boxing (97.42%); Eagle of Twilight Line is a specialist Pure Fiction option.",

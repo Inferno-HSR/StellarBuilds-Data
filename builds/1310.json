@@ -3,7 +3,7 @@
   "characterId": "1310",
   "name": "Firefly",
   "role": "MAIN_DPS",
-  "revision": 2,
+  "revision": 3,
   "lastUpdated": "2026-12-01",
   "recommendedBuild": {
     "relicSets": [
@@ -55,7 +55,7 @@
         "priority": 3
       },
       {
-        "lightConeId": "21009",
+        "lightConeId": "21042",
         "priority": 4
       }
     ],
@@ -86,6 +86,7 @@
       }
     ],
     "notes": [
+      "Prydwen source: live character build guide checked 2026-12-01. Item names and ranking order follow the guide; item IDs were resolved against the uploaded StarRailRes relic_sets(3).json and light_cones(3).json files.",
       "Primary source: Prydwen Firefly guide, checked 2026-12-01. Guide last updated May 31, 2026.",
       "Light Cone ranking: Whereabouts Should Dreams Rest S1 (117.76%); Thus Burns the Dawn S1 (115.57%); On the Fall of an Aeon S5 (100%); Indelible Promise S5 (98.14%).",
       "Relic ranking: 4-piece Iron Cavalry Against the Scourge (100%); 4-piece Thief of Shooting Meteor (90.87%).",
