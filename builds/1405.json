@@ -87,7 +87,7 @@
       {
         "stat": "ATK",
         "target": 3000.0,
-        "minTarget": 3000.0,
+        "minTarget": 2600.0,
         "condition": "PRE_COMBAT"
       }
     ],
