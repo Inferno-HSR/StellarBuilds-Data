@@ -2,72 +2,99 @@
   "schemaVersion": 1,
   "characterId": "1310",
   "name": "Firefly",
-  "role": "BREAK_MAIN_DPS",
+  "role": "MAIN_DPS",
   "revision": 2,
-  "lastUpdated": "2026-11-30",
-
+  "lastUpdated": "2026-12-01",
   "recommendedBuild": {
     "relicSets": [
       {
         "setId": "119",
         "pieces": 4,
         "priority": 1
+      },
+      {
+        "setId": "111",
+        "pieces": 4,
+        "priority": 2
       }
     ],
-
     "planarSets": [
       {
         "setId": "316",
         "pieces": 2,
         "priority": 1
+      },
+      {
+        "setId": "307",
+        "pieces": 2,
+        "priority": 2
       }
     ],
-
     "mainStats": {
       "BODY": "ATK_PERCENT",
       "FEET": "SPD",
       "PLANAR_SPHERE": "ATK_PERCENT",
       "LINK_ROPE": "BREAK_EFFECT"
     },
-
     "substatPriority": [
       "SPD",
       "BREAK_EFFECT",
       "ATK_PERCENT"
     ],
-
     "lightCones": [
       {
         "lightConeId": "23025",
         "priority": 1
       },
       {
-        "lightConeId": "24000",
+        "lightConeId": "23044",
         "priority": 2
       },
       {
-        "lightConeId": "21042",
+        "lightConeId": "23001",
         "priority": 3
+      },
+      {
+        "lightConeId": "21009",
+        "priority": 4
       }
     ],
-
     "statTargets": [
       {
+        "stat": "HP",
+        "target": 2600.0,
+        "minTarget": 2600.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
         "stat": "SPD",
-        "target": 210,
-        "condition": "IN_COMBAT"
+        "target": 157.0,
+        "minTarget": 157.0,
+        "condition": "PRE_COMBAT"
       },
       {
         "stat": "BREAK_EFFECT",
-        "target": 250,
-        "condition": "OUT_OF_COMBAT"
+        "target": 300.0,
+        "minTarget": 300.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 178.4,
+        "minTarget": 178.4,
+        "condition": "PRE_COMBAT"
       }
     ],
-
     "notes": [
-      "Prioritize Break Effect for Super Break damage.",
-      "Reach the desired Speed breakpoint.",
-      "ATK contributes to Firefly's Break Effect through her traces."
+      "Primary source: Prydwen Firefly guide, checked 2026-12-01. Guide last updated May 31, 2026.",
+      "Light Cone ranking: Whereabouts Should Dreams Rest S1 (117.76%); Thus Burns the Dawn S1 (115.57%); On the Fall of an Aeon S5 (100%); Indelible Promise S5 (98.14%).",
+      "Relic ranking: 4-piece Iron Cavalry Against the Scourge (100%); 4-piece Thief of Shooting Meteor (90.87%).",
+      "Planar ranking: 2-piece Forge of the Kalpagni Lantern (100%); 2-piece Talia: Kingdom of Banditry (96.77%).",
+      "Main stats: ATK% Body; SPD Feet; ATK% Planar Sphere; Break Effect Link Rope.",
+      "Substats: SPD until breakpoint > Break Effect% > ATK%.",
+      "Endgame targets: HP 2600+; SPD 157; Break Effect 300%. Other SPD breakpoint: 178.4 for Memory of Chaos.",
+      "Prydwen explains that 157 SPD is tuned for Anomaly Arbitration; 178.4 is another Memory of Chaos breakpoint. Firefly's fully buffed in-combat Speed goal is 210 or higher, depending on cycle goals.",
+      "Firefly's ATK-to-Break Effect conversion and team buffs mean displayed in-combat stats can differ substantially from out-of-combat character-screen values."
     ]
   }
 }

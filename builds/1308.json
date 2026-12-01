@@ -3,7 +3,7 @@
   "characterId": "1308",
   "name": "Acheron",
   "role": "MAIN_DPS",
-  "revision": 1,
+  "revision": 2,
   "lastUpdated": "2026-12-01",
   "recommendedBuild": {
     "relicSets": [
@@ -62,25 +62,61 @@
     ],
     "statTargets": [
       {
+        "stat": "HP",
+        "target": 2800.0,
+        "minTarget": 2800.0,
+        "maxTarget": 3000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 800.0,
+        "minTarget": 800.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ATK",
+        "target": 2900.0,
+        "minTarget": 2900.0,
+        "maxTarget": 3200.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
         "stat": "CRIT_RATE",
         "target": 80.0,
-        "condition": "OUT_OF_COMBAT"
+        "minTarget": 80.0,
+        "maxTarget": 90.0,
+        "condition": "PRE_COMBAT"
       },
       {
         "stat": "CRIT_DAMAGE",
         "target": 160.0,
-        "condition": "OUT_OF_COMBAT"
+        "minTarget": 160.0,
+        "maxTarget": 180.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 101.0,
+        "minTarget": 101.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "minTarget": 134.0,
+        "condition": "PRE_COMBAT"
       }
     ],
     "notes": [
-      "Primary source: Prydwen Acheron build guide, checked 2026-12-01.",
-      "Light Cone order: Along the Passing Shore S1 (105.80%); Holiday Thermae Escapade S5 (101.80%); Boundless Choreo S5 (100.00%); Good Night and Sleep Well S5 (96.63%).",
-      "Relic order: 4-piece Eagle of Twilight Line (100.00%); 4-piece Pioneer Diver of Dead Waters (88.87%). Prydwen notes Eagle can provide more turns through Ultimate-triggered action advance; ATK% feet recommended.",
-      "Planar order: Izumo Gensei and Takama Divine Realm (100.00%); Inert Salsotto (98.36%).",
-      "Main-stat alternatives: Body CRIT Rate >= CRIT DMG; Feet ATK% > SPD; Sphere ATK% > Lightning DMG; Rope ATK%.",
-      "Substats: SPD > CRIT Rate = CRIT DMG > ATK%. SPD depends on team and action breakpoint; with Sparkle, SPD can be deprioritized.",
-      "Prydwen suggested endgame starting line: approximately 80% CRIT Rate and 160% CRIT DMG, maintaining roughly a 1:2 CRIT ratio.",
-      "Optimal relic choice depends on team composition and Affinitive Eidolon availability."
+      "Primary source: Prydwen Acheron guide, checked 2026-12-01. Guide last updated November 28, 2026.",
+      "Light Cone ranking: Along the Passing Shore S1 (105.80%); Holiday Thermae Escapade S5 (101.80%); Boundless Choreo S5 (100%); Good Night and Sleep Well S5 (96.63%).",
+      "Relic ranking: 4-piece Eagle of Twilight Line (100%); 4-piece Pioneer Diver of Dead Waters (88.87%). Prydwen notes Pioneer can be the higher personal-damage option, while Eagle can provide more turns through its action advance.",
+      "Planar ranking: 2-piece Izumo Gensei and Takama Divine Realm (100%); 2-piece Inert Salsotto (98.36%). Izumo's bonus requires another Nihility ally.",
+      "Main stats: Body CRIT Rate >= CRIT DMG; Feet ATK% > SPD; Sphere ATK% > Lightning DMG; Rope ATK%. The JSON stores the first-listed/default option; alternatives are retained here.",
+      "Substats: SPD > CRIT Rate = CRIT DMG > ATK%. Maintain approximately a 1:2 CRIT Rate to CRIT DMG ratio.",
+      "Endgame targets: HP 2800-3000+; DEF 800+; ATK 2900-3200+; CRIT Rate 80-90%+; CRIT DMG 160-180%+; SPD 101 or 134+.",
+      "SPD is a breakpoint choice. If using Sparkle, Prydwen says to fully ignore SPD. The two SPD entries represent alternative breakpoints, not simultaneous requirements."
     ]
   }
 }

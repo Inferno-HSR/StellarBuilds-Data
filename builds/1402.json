@@ -3,7 +3,7 @@
   "characterId": "1402",
   "name": "Aglaea",
   "role": "MAIN_DPS",
-  "revision": 1,
+  "revision": 2,
   "lastUpdated": "2026-12-01",
   "recommendedBuild": {
     "relicSets": [
@@ -23,7 +23,7 @@
         "priority": 2
       },
       {
-        "setId": "100",
+        "setId": "102",
         "pieces": 2,
         "priority": 2
       },
@@ -38,7 +38,7 @@
         "priority": 2
       },
       {
-        "setId": "100",
+        "setId": "102",
         "pieces": 4,
         "priority": 3
       }
@@ -91,52 +91,66 @@
         "priority": 3
       },
       {
-        "lightConeId": "21051",
+        "lightConeId": "21052",
         "priority": 4
+      },
+      {
+        "lightConeId": "21051",
+        "priority": 5
       }
     ],
     "statTargets": [
       {
         "stat": "ATK",
         "target": 1900.0,
+        "minTarget": 1900.0,
+        "maxTarget": 2200.0,
         "condition": "PRE_COMBAT"
       },
       {
         "stat": "HP",
         "target": 2800.0,
+        "minTarget": 2800.0,
+        "maxTarget": 3100.0,
         "condition": "PRE_COMBAT"
       },
       {
         "stat": "DEF",
         "target": 900.0,
+        "minTarget": 900.0,
         "condition": "PRE_COMBAT"
       },
       {
         "stat": "CRIT_RATE",
         "target": 80.0,
+        "minTarget": 80.0,
+        "maxTarget": 100.0,
         "condition": "PRE_COMBAT"
       },
       {
         "stat": "CRIT_DAMAGE",
         "target": 100.0,
+        "minTarget": 100.0,
+        "maxTarget": 140.0,
         "condition": "PRE_COMBAT"
       },
       {
         "stat": "ENERGY_REGEN",
         "target": 119.4,
+        "minTarget": 119.4,
         "condition": "PRE_COMBAT"
       }
     ],
     "notes": [
-      "Primary source: Prydwen Aglaea build guide, checked 2026-12-01.",
-      "Light Cone order: Time Woven Into Gold S1 (121.94%); Sweat Now, Cry Less S5 (108.85%); Reminiscence S5 (100.90%); Sweat Now, Cry Less S1 (100.00%); Geniuses' Greetings S5 (97.82%). Sweat Now, Cry Less appears twice in the ranking at different Superimpositions; the current schema can only store one entry per Light Cone ID.",
-      "Relic priority: 4-piece Hero of Triumphant Song (100.00%). If unavailable with satisfactory stats, use 2-piece Scholar Lost in Erudition plus a 2-piece flex bonus from Band of Sizzling Thunder, Musketeer of Wild Wheat, Prisoner in Deep Confinement, The Wind-Soaring Valorous, or Hero of Triumphant Song. Prydwen also lists 4-piece Musketeer of Wild Wheat at 93.71%.",
-      "Planar order: The Wondrous BananAmusement Park; Rutilant Arena; Firmament Frontline: Glamoth; Arcadia of Woven Dreams.",
-      "Main-stat alternatives: Body CRIT Rate = CRIT DMG; Feet ATK% = SPD; Sphere Lightning DMG; Rope Energy Regeneration Rate > ATK%.",
+      "Primary source: Prydwen Aglaea guide, checked 2026-12-01. Guide last updated May 31, 2026.",
+      "Light Cone ranking: Time Woven Into Gold S1 (121.94%); Sweat Now, Cry Less S5 (108.85%); Reminiscence S5 (100.90%); Sweat Now, Cry Less S1 (100%); Geniuses' Greetings S5 (97.82%). The current DTO stores only Light Cone ID and priority, so the duplicate S1/S5 ranking entries share one ID; the S1/S5 distinction is preserved here.",
+      "Relic ranking: 4-piece Hero of Triumphant Song (100%); 2-piece Scholar Lost in Erudition + 2-piece flex (94.31%); 4-piece Musketeer of Wild Wheat (93.71%).",
+      "Prydwen flex options for Scholar 2-piece: Band of Sizzling Thunder, Musketeer of Wild Wheat, Prisoner in Deep Confinement, The Wind-Soaring Valorous, or Hero of Triumphant Song.",
+      "Planar ranking: The Wondrous BananAmusement Park; Rutilant Arena; Firmament Frontline: Glamoth; Arcadia of Woven Dreams.",
+      "Main stats: Body CRIT Rate = CRIT DMG; Feet ATK% = SPD; Sphere Lightning DMG; Rope Energy Regeneration Rate > ATK%. The JSON stores the first-listed option where alternatives exist.",
       "Substats: SPD until desired breakpoint > CRIT Rate = CRIT DMG > ATK%.",
-      "Endgame stats: ATK 1900-2200+ pre-combat; HP 2800-3100; DEF 900+; CRIT Rate 80-100%; CRIT DMG 100-140%+; Energy Regeneration Rate 119.4%. SPD is team- and breakpoint-dependent; refer to Prydwen's Speed Guide.",
-      "The 2-piece Scholar + Flex recommendation is a combination, not independent 2-piece alternatives. The current schema cannot encode grouped combinations, so the valid flex pieces are documented here.",
-      "The schema stores a single numeric target, so ranged Prydwen targets are represented by their lower bound: ATK 1900+ (guide range 1900-2200+), CRIT Rate 80% (guide range 80-100%), and CRIT DMG 100% (guide range 100-140%+)."
+      "Endgame stats: ATK 1900-2200+ (Pre Combat); HP 2800-3100; DEF 900+; CRIT Rate 80-100%; CRIT DMG 100-140%+; Energy Regeneration Rate 119.4%. SPD has no single universal number; refer to Prydwen's Speed Guide and team tuning.",
+      "Aglaea is highly team-dependent. Energy support and action-advance timing affect her practical speed and rotation."
     ]
   }
 }
