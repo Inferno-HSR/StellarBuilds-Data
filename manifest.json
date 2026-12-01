@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "databaseVersion": 3,
+  "databaseVersion": 4,
   "lastUpdated": "2026-12-01",
   "characters": {
     "1308": {
@@ -14,6 +14,10 @@
     "1511": {
       "file": "builds/1511.json",
       "revision": 1
+    },
+    "1310": {
+      "file": "builds/1310.json",
+      "revision": 2
     }
   }
 }
