@@ -3,10 +3,6 @@
   "databaseVersion": 3,
   "lastUpdated": "2026-12-01",
   "characters": {
-	"1310": {
-      "file": "builds/1310.json",
-      "revision": 2
-    }
     "1308": {
       "file": "builds/1308.json",
       "revision": 1
