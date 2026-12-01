@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1511",
+  "name": "Aeon ★ Aha",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-01",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "133",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "130",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "129",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "329",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "HP_PERCENT",
+      "LINK_ROPE": "HP_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23065",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21064",
+        "priority": 2
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "SPD",
+        "target": 150.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 100.0,
+        "condition": "IN_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 140.0,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Primary source: Prydwen Aeon ★ Aha build guide, checked 2026-12-01.",
+      "Light Cone order: Upon the First Echo of 'Aha' S1; Mushy Shroomy's Adventures S5. Prydwen describes Mushy Shroomy's Adventures as a strong F2P alternative.",
+      "Relic priority: Dreamlit Actor (general best-in-slot); Diviner of Distant Reach if no teammate is holding it. Specialist option: Ever-Glorious Magical Girl for Aha's personal damage in Elation Trailblazer DPS setups.",
+      "Planar priority: God's Moment of Joy; Broken Keel. Broken Keel is a team-buffing option, particularly with Pearl, when the opening action advance is not needed.",
+      "Main stats: Body CRIT Rate; Feet SPD; Sphere HP% / DEF%; Rope HP% / DEF%.",
+      "Substats: SPD > CRIT Rate / CRIT DMG.",
+      "Endgame targets: SPD 150+; CRIT Rate 100% in combat; CRIT DMG 140%+.",
+      "Aha's A6 grants additional Elation at 125 SPD and 150 SPD. Prydwen notes there is no additional A6 benefit from exceeding 150 SPD."
+    ]
+  }
+}
