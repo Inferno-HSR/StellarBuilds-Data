@@ -13,7 +13,7 @@
         "priority": 1
       },
       {
-        "setId": "109",
+        "setId": "108",
         "pieces": 4,
         "priority": 2
       },
@@ -25,12 +25,12 @@
     ],
     "planarSets": [
       {
-        "setId": "302",
+        "setId": "314",
         "pieces": 2,
         "priority": 1
       },
       {
-        "setId": "303",
+        "setId": "309",
         "pieces": 2,
         "priority": 2
       }
@@ -53,15 +53,15 @@
         "priority": 1
       },
       {
-        "lightConeId": "23035",
+        "lightConeId": "23037",
         "priority": 2
       },
       {
-        "lightConeId": "21040",
+        "lightConeId": "22004",
         "priority": 3
       },
       {
-        "lightConeId": "21015",
+        "lightConeId": "21034",
         "priority": 4
       }
     ],
@@ -87,7 +87,7 @@
       {
         "stat": "ATK",
         "target": 3000.0,
-        "minTarget": 2600.0,
+        "minTarget": 3000.0,
         "condition": "PRE_COMBAT"
       }
     ],

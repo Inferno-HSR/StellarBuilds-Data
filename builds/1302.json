@@ -25,17 +25,17 @@
     ],
     "planarSets": [
       {
-        "setId": "303",
+        "setId": "306",
         "pieces": 2,
         "priority": 1
       },
       {
-        "setId": "305",
+        "setId": "313",
         "pieces": 2,
         "priority": 2
       },
       {
-        "setId": "308",
+        "setId": "311",
         "pieces": 2,
         "priority": 3
       }
@@ -54,7 +54,7 @@
     ],
     "lightCones": [
       {
-        "lightConeId": "23035",
+        "lightConeId": "23037",
         "priority": 1
       },
       {
@@ -62,15 +62,15 @@
         "priority": 2
       },
       {
-        "lightConeId": "21035",
+        "lightConeId": "21034",
         "priority": 3
       },
       {
-        "lightConeId": "23005",
+        "lightConeId": "23000",
         "priority": 4
       },
       {
-        "lightConeId": "21002",
+        "lightConeId": "24004",
         "priority": 5
       }
     ],
