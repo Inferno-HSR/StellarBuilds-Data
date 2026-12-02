@@ -46,16 +46,16 @@
       }
     ],
     "mainStats": {
-      "body": "CRIT Rate >= CRIT DMG",
-      "feet": "SPD >= ATK%",
-      "sphere": "Lightning DMG > ATK%",
-      "rope": "ATK%"
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "LIGHTNING_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
     },
     "substatPriority": [
-      "SPD (to desired breakpoint)",
-      "CRIT Rate",
-      "CRIT DMG",
-      "ATK%"
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
     ],
     "lightCones": [
       {

@@ -56,16 +56,16 @@
       }
     ],
     "mainStats": {
-      "body": "HP% > DEF%",
-      "feet": "SPD",
-      "sphere": "Fire DMG >= HP%",
-      "rope": "Energy Regeneration Rate"
+      "BODY": "HP_PERCENT",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "FIRE_DMG",
+      "LINK_ROPE": "ENERGY_REGEN_RATE"
     },
     "substatPriority": [
       "SPD",
-      "HP%",
-      "DEF%",
-      "Effect RES%"
+      "HP_PERCENT",
+      "DEF_PERCENT",
+      "EFFECT_RES"
     ],
     "lightCones": [
       {

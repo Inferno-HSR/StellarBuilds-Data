@@ -46,15 +46,15 @@
       }
     ],
     "mainStats": {
-      "body": "CRIT Rate",
-      "feet": "ATK%",
-      "sphere": "Lightning DMG",
-      "rope": "ATK%"
+      "BODY": "CRIT_RATE",
+      "FEET": "ATK_PERCENT",
+      "PLANAR_SPHERE": "LIGHTNING_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
     },
     "substatPriority": [
-      "CRIT Rate",
-      "CRIT DMG",
-      "ATK%",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT",
       "SPD"
     ],
     "lightCones": [
