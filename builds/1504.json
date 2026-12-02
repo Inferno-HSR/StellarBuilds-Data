@@ -46,10 +46,10 @@
       }
     ],
     "mainStats": {
-      "body": "CRIT Rate / CRIT DMG",
-      "feet": "ATK% >= SPD",
-      "sphere": "Lightning DMG > ATK%",
-      "rope": "ATK% > Energy Regeneration Rate"
+      "body": "CRIT Rate",
+      "feet": "ATK%",
+      "sphere": "Lightning DMG",
+      "rope": "ATK%"
     },
     "substatPriority": [
       "CRIT Rate",
