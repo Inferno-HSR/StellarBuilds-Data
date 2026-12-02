@@ -1,35 +1,47 @@
 {
   "schemaVersion": 1,
-  "databaseVersion": 7,
-  "lastUpdated": "2026-12-01",
+  "databaseVersion": 6,
+  "lastUpdated": "2026-12-03",
   "characters": {
     "1310": {
       "file": "builds/1310.json",
-      "revision": 3
+      "revision": 2
     },
     "1308": {
       "file": "builds/1308.json",
-      "revision": 3
+      "revision": 2
     },
     "1402": {
       "file": "builds/1402.json",
-      "revision": 3
+      "revision": 2
     },
     "1511": {
       "file": "builds/1511.json",
       "revision": 2
     },
-    "1302": {
-      "file": "builds/1302.json",
-      "revision": 2
-    },
     "1405": {
       "file": "builds/1405.json",
-      "revision": 2
+      "revision": 1
     },
     "1015": {
       "file": "builds/1015.json",
-      "revision": 2
+      "revision": 1
+    },
+    "1302": {
+      "file": "builds/1302.json",
+      "revision": 1
+    },
+	"1008": {
+      "file": "builds/1008.json",
+      "revision": 1
+    },
+	"1009": {
+      "file": "builds/1009.json",
+      "revision": 1
+    },
+	"1504": {
+      "file": "builds/1504.json",
+      "revision": 1
     }
   }
 }

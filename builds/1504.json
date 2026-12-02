@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1504",
+  "name": "Ashveil",
+  "role": "Main DPS / Sub-DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "115",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "117",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "326",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "315",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "318",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "body": "CRIT Rate",
+      "feet": "ATK% / SPD",
+      "sphere": "Lightning DMG",
+      "rope": "ATK% / Energy Regeneration Rate"
+    },
+    "substatPriority": [
+      "CRIT Rate",
+      "CRIT DMG",
+      "ATK%",
+      "SPD"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23056",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23020",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23016",
+        "priority": 3
+      },
+      {
+        "lightConeId": "24001",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21062",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "ATK",
+        "target": 3000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 100.0,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "CRIT_DMG",
+        "target": 125.0,
+        "minTarget": 100.0,
+        "maxTarget": 150.0,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "SPD",
+        "target": 135.0,
+        "condition": "OPTIONAL_BREAKPOINT"
+      }
+    ],
+    "notes": [
+      "The Ashblazing Grand Duke and Pioneer Diver of Dead Waters are the primary listed 4-piece options.",
+      "Eagle of Twilight Line is a specialist option for suitable support-oriented setups, not a universal default.",
+      "City of Converging Stars is listed for sub-DPS use.",
+      "Duran, Dynasty of Running Wolves is an alternative for main-DPS setups, especially with ATK buffers.",
+      "The Wondrous BananAmusement Park is conditional on Dan Heng • Permansor Terrae being the Bondmate.",
+      "SPD boots and Energy Regeneration Rate rope are situational alternatives; ATK% is the default direction."
+    ]
+  }
+}

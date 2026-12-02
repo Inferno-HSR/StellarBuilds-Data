@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1009",
+  "name": "Asta",
+  "role": "Support",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "114",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 3
+      },
+      {
+        "setId": "118",
+        "pieces": 4,
+        "priority": 4
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "308",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 5
+      }
+    ],
+    "mainStats": {
+      "body": "HP% / DEF%",
+      "feet": "SPD",
+      "sphere": "HP% / Fire DMG (situational)",
+      "rope": "Energy Regeneration Rate"
+    },
+    "substatPriority": [
+      "SPD",
+      "HP%",
+      "DEF%",
+      "Effect RES%"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "21018",
+        "priority": 1
+      },
+      {
+        "lightConeId": "20012",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23003",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21011",
+        "priority": 4
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "SPD",
+        "target": 143.0,
+        "minTarget": 134.0,
+        "maxTarget": 160.0,
+        "condition": "BREAKPOINTS"
+      },
+      {
+        "stat": "HP",
+        "target": 4000.0,
+        "minTarget": 3600.0,
+        "maxTarget": 4400.0,
+        "condition": "REFERENCE"
+      },
+      {
+        "stat": "DEF",
+        "target": 1000.0,
+        "minTarget": 900.0,
+        "maxTarget": 1100.0,
+        "condition": "REFERENCE"
+      },
+      {
+        "stat": "EFFECT_RES",
+        "target": 30.0,
+        "condition": "BROKEN_KEEL_PERCENT"
+      },
+      {
+        "stat": "ENERGY_REGEN_RATE",
+        "target": 19.44,
+        "condition": "PERCENT"
+      }
+    ],
+    "notes": [
+      "Messenger Traversing Hackerspace is the primary listed 4-piece option.",
+      "A 2-piece Messenger combination can be completed with another useful 2-piece set.",
+      "Eagle of Twilight Line is a specialist option for faster Ultimate rotations.",
+      "Watchmaker, Master of Dream Machinations is intended for Break-focused teams.",
+      "Choose Fleet of the Ageless for ATK-scaling teams, Broken Keel for CRIT-focused teams, Penacony for Fire damage teams, or Lushaka for suitable team setups.",
+      "Planetary Rendezvous is a specialist Light Cone option for teams with Fire damage dealers.",
+      "Energy requirements depend on Eidolons, rotation, and incoming hits; the listed regeneration figure is a reference."
+    ]
+  }
+}
