@@ -56,9 +56,9 @@
       }
     ],
     "mainStats": {
-      "body": "HP% / DEF%",
+      "body": "HP% > DEF%",
       "feet": "SPD",
-      "sphere": "HP% / Fire DMG (situational)",
+      "sphere": "Fire DMG >= HP%",
       "rope": "Energy Regeneration Rate"
     },
     "substatPriority": [

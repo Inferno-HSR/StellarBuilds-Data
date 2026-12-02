@@ -46,9 +46,9 @@
       }
     ],
     "mainStats": {
-      "body": "CRIT Rate / CRIT DMG",
-      "feet": "SPD / ATK%",
-      "sphere": "Lightning DMG",
+      "body": "CRIT Rate >= CRIT DMG",
+      "feet": "SPD >= ATK%",
+      "sphere": "Lightning DMG > ATK%",
       "rope": "ATK%"
     },
     "substatPriority": [
