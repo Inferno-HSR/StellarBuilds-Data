@@ -59,7 +59,7 @@
       "BODY": "HP_PERCENT",
       "FEET": "SPD",
       "PLANAR_SPHERE": "FIRE_DMG",
-      "LINK_ROPE": "ENERGY_REGEN_RATE"
+      "LINK_ROPE": "ENERGY_REGEN"
     },
     "substatPriority": [
       "SPD",
