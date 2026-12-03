@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1109",
+  "name": "Hook",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "117",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "117",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "107",
+        "pieces": 4,
+        "priority": 4
+      },
+      {
+        "setId": "107",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 6
+      },
+      {
+        "setId": "116",
+        "pieces": 2,
+        "priority": 7
+      },
+      {
+        "setId": "120",
+        "pieces": 2,
+        "priority": 8
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "311",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "309",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "301",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "FIRE_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "24000",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21026",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21012",
+        "priority": 3
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 2800.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "DEF",
+        "target": 800.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "ATK",
+        "target": 2500.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 70.0,
+        "minTarget": 65.0,
+        "maxTarget": 75.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 140.0,
+        "minTarget": 130.0,
+        "maxTarget": 150.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "condition": "ENDGAME"
+      }
+    ],
+    "notes": [
+      "Prydwen ranks Pioneer Diver of Dead Waters (4-piece) first, but its full set bonus uptime requires 3 debuffs on the target. Scholar Lost in Erudition (4-piece) is second; Firesmith of Lava-Forging (4-piece) is another listed option.",
+      "Prydwen planar ranking: Firmament Frontline: Glamoth > Rutilant Arena > Space Sealing Station. Glamoth's value depends on reaching its 135 / 160 SPD thresholds.",
+      "Main stats: CRIT Rate >= CRIT DMG body; SPD >= ATK% feet; Fire DMG > ATK% sphere; ATK% rope. This profile chooses CRIT Rate, SPD, Fire DMG and ATK%.",
+      "Substats: SPD (breakpoint) > CRIT Rate = CRIT DMG > ATK%.",
+      "Prydwen's Light Cone order: On the Fall of an Aeon S5 > Woof! Walk Time! S5 > A Secret Vow S5.",
+      "Hook's build is a conventional CRIT damage build; her Burn application and Talent energy generation are useful, but the listed build priorities remain SPD, CRIT and ATK."
+    ]
+  }
+}
