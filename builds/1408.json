@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1408",
+  "name": "Phainon",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "126",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "131",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "105",
+        "pieces": 4,
+        "priority": 3
+      },
+      {
+        "setId": "131",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "121",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 6
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "321",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "309",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "PHYSICAL_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23044",
+        "priority": 1
+      },
+      {
+        "lightConeId": "24000",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23002",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21058",
+        "priority": 4
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "ATK",
+        "target": 2400.0,
+        "minTarget": 2200.0,
+        "maxTarget": 2600.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "HP",
+        "target": 3200.0,
+        "minTarget": 3200.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 1000.0,
+        "minTarget": 1000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 95.0,
+        "minTarget": 90.0,
+        "maxTarget": 100.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 170.0,
+        "minTarget": 160.0,
+        "maxTarget": 180.0,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "As Navigator Isee Sees It (4-piece) is Prydwen's current Best-in-Slot relic set, although Wavestrider Captain (4-piece) is extremely close and remains a widely used signature-style option. Scholar Lost in Erudition and Champion of Streetwise Boxing are additional alternatives.",
+      "Arcadia of Woven Dreams is the preferred planar set because Phainon counts as alone during his Ultimate; Rutilant Arena is a competitive alternative because most of his damage is Basic and Skill damage.",
+      "Main stats: CRIT Rate body (CRIT DMG is an option if CRIT Rate is already sufficient), SPD or ATK% feet, Physical DMG sphere, and ATK% rope.",
+      "Prydwen's endgame targets: 2200–2600+ ATK, 3200+ HP, 1000+ DEF, 90–100% CRIT Rate, and 160–180%+ CRIT DMG before trace buffs.",
+      "Speed is team-tuned rather than a fixed damage target: Phainon does not benefit from SPD during his Ultimate, but acting just before Sunday or Bronya can generate Coreflame faster. Example tuning: Phainon 136, Sunday 135, Bronya 134 SPD.",
+      "Thus Burns the Dawn is Phainon's clear best Light Cone. On the Fall of an Aeon is the best F2P option; Something Irreplaceable and A Trail of Bygone Blood are alternatives depending on CRIT Rate needs."
+    ]
+  }
+}

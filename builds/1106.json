@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1106",
+  "name": "Pela",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "121",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "130",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "125",
+        "pieces": 2,
+        "priority": 5
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "308",
+        "pieces": 2,
+        "priority": 5
+      }
+    ],
+    "mainStats": {
+      "BODY": "EFFECT_HIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "HP_PERCENT",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "EFFECT_HIT_RATE",
+      "SPD",
+      "HP_PERCENT",
+      "DEF_PERCENT",
+      "EFFECT_RES"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23043",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21015",
+        "priority": 2
+      },
+      {
+        "lightConeId": "22000",
+        "priority": 3
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "EFFECT_HIT_RATE",
+        "target": 67.0,
+        "minTarget": 67.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 143.0,
+        "minTarget": 143.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "HP",
+        "target": 3750.0,
+        "minTarget": 3500.0,
+        "maxTarget": 4000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 1000.0,
+        "minTarget": 1000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ENERGY_REGEN",
+        "target": 19.44,
+        "minTarget": 19.44,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Prydwen's default Pela build is a fast debuffer: reach 67% Effect Hit Rate (including her A4 trace), then prioritize Speed and defensive stats.",
+      "Eagle of Twilight Line (4-piece) is the top set because its action advance helps Pela cycle her Ultimate. Messenger 2-piece and the 2-piece bonuses from Sacerdos, Diviner and Warrior are flexible alternatives.",
+      "Broken Keel is the leading general supportive planar set when Pela reaches 30% Effect RES. Fleet, Penacony and Lushaka are team-dependent alternatives; Sprightly Vonwacq is a specialist option for earlier opening debuffs.",
+      "Main stats: Effect Hit Rate body, SPD feet, HP% or DEF% sphere, and Energy Regeneration Rate rope.",
+      "Prydwen's recommended endgame targets are 3500–4000+ HP, 1000+ DEF, 143 SPD (with 134/160+ as alternative breakpoints), 19.44%+ Energy Regeneration Rate and 67% Effect Hit Rate including A4."
+    ]
+  }
+}

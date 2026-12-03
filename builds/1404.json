@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1404",
+  "name": "Mydei",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "104",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "122",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "113",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "319",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "309",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "HP_PERCENT",
+      "SPHERE": "HP_PERCENT",
+      "LINK_ROPE": "HP_PERCENT"
+    },
+    "substatPriority": [
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "HP_PERCENT",
+      "SPD"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23039",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23009",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21012",
+        "priority": 3
+      },
+      {
+        "lightConeId": "22003",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21038",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 8000.0,
+        "minTarget": 7500.0,
+        "maxTarget": 8500.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 75.0,
+        "minTarget": 70.0,
+        "maxTarget": 85.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 160.0,
+        "minTarget": 150.0,
+        "maxTarget": 180.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "minTarget": 0.0,
+        "maxTarget": 134.0,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Scholar Lost in Erudition (4-piece) is Prydwen's best relic set because most of Mydei's damage comes from his Skill. Hunter of Glacial Forest is the main alternative.",
+      "Bone Collection's Serene Demesne is the leading planar option for Mydei; Rutilant Arena is a usable alternative when its CRIT Rate requirement is met.",
+      "Mydei is an HP-scaling damage dealer. Prioritize HP% and CRIT stats; HP% feet are the default, with Speed feet as an option when the team needs him to act more frequently.",
+      "Flame of Blood, Blaze My Path is his signature and best Light Cone by a substantial margin. The Unreachable Side and A Secret Vow are alternatives; Ninja Record: Sound Hunt is a strong accessible option.",
+      "HP is a major offensive stat for Mydei. The listed HP and CRIT values are practical build targets, not strict thresholds; tune Speed to the team rather than forcing 134 if running a slow Mydei setup."
+    ]
+  }
+}

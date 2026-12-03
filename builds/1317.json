@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1317",
+  "name": "Rappa",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "119",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "111",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "119",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "111",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 4
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "307",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "316",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "mainStats": {
+      "BODY": "ATK_PERCENT",
+      "FEET": "SPD",
+      "SPHERE": "ATK_PERCENT",
+      "LINK_ROPE": "BREAK_EFFECT"
+    },
+    "substatPriority": [
+      "SPD",
+      "BREAK_EFFECT",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23033",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21045",
+        "priority": 2
+      },
+      {
+        "lightConeId": "24004",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21013",
+        "priority": 4
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 2800.0,
+        "minTarget": 2800.0
+      },
+      {
+        "stat": "DEF",
+        "target": 800.0,
+        "minTarget": 800.0
+      },
+      {
+        "stat": "ATK",
+        "target": 3200.0,
+        "condition": "IN_COMBAT"
+      },
+      {
+        "stat": "BREAK_EFFECT",
+        "target": 200.0,
+        "minTarget": 160.0,
+        "maxTarget": 240.0
+      },
+      {
+        "stat": "SPD",
+        "target": 147.0,
+        "minTarget": 145.0,
+        "maxTarget": 150.0
+      }
+    ],
+    "notes": [
+      "Iron Cavalry Against the Scourge (4-piece) is the best general option in traditional Super Break teams. Thief of Shooting Meteor (4-piece) is especially strong in Pure Fiction or encounters with frequent breaks because of its extra Energy generation.",
+      "The 2+2 Iron Cavalry / Thief combination is a temporary mixed option. Eagle of Twilight Line (4-piece) is a specialist alternative for carefully speed-tuned 3-action rotations.",
+      "Talia: Kingdom of Banditry is the best all-around planar set, provided Rappa reaches 145 SPD. Forge of the Kalpagni Lantern is conditional and performs better against Fire-weak enemies.",
+      "Main stats: ATK%, SPD, ATK%, Break Effect. Energy Regeneration Rate rope is an alternative if needed for rotation consistency.",
+      "Stat targets follow Prydwen: 2,800+ HP, 800+ DEF, 3,200 ATK fully buffed in combat (optional), 160–240%+ Break Effect before team buffs, and 145–150+ SPD.",
+      "Light Cone order follows Prydwen: Ninjutsu Inscription: Dazzling Evilbreaker, After the Charmony Fall, Eternal Calculus, and Make the World Clamor."
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1309",
+  "name": "Robin",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "116",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "123",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "102",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "308",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "ATK_PERCENT",
+      "FEET": "ATK_PERCENT",
+      "SPHERE": "ATK_PERCENT",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "ATK_PERCENT",
+      "SPD",
+      "ATK",
+      "HP_PERCENT",
+      "DEF_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23026",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23003",
+        "priority": 2
+      },
+      {
+        "lightConeId": "22002",
+        "priority": 3
+      },
+      {
+        "lightConeId": "20012",
+        "priority": 4
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3200.0,
+        "minTarget": 3200.0
+      },
+      {
+        "stat": "ATK",
+        "target": 3700.0,
+        "minTarget": 3000.0,
+        "maxTarget": 4400.0
+      },
+      {
+        "stat": "DEF",
+        "target": 800.0,
+        "minTarget": 800.0
+      },
+      {
+        "stat": "SPD",
+        "target": 120.0,
+        "minTarget": 120.0
+      },
+      {
+        "stat": "ENERGY_REGEN",
+        "target": 119.44,
+        "minTarget": 119.44
+      }
+    ],
+    "notes": [
+      "Primary build recommendation from Prydwen: 2-piece Musketeer of Wild Wheat + 2-piece Prisoner in Deep Confinement (both 12% ATK). Hero of Triumphant Song is a newer 4-piece alternative where its memosprite conditions are met; Musketeer 4-piece is also viable.",
+      "Sprightly Vonwacq is the top planar option. Lushaka, the Sunken Seas, Fleet of the Ageless and Penacony are alternatives depending on team and opening turn order.",
+      "Main stats: ATK% body, ATK% feet, ATK% sphere, Energy Regeneration Rate rope. SPD boots are only needed if required to act before the team.",
+      "Prioritize ATK% heavily because Robin's team ATK buff and Concerto additional damage scale with her ATK. SPD is mainly for acting first; 120–121 SPD is a useful opening target, especially with Vonwacq. Energy requirements depend on team and encounter.",
+      "Recommended endgame targets from Prydwen: 3,200+ HP, 3,000–4,400+ ATK, 800+ DEF, 120+ SPD, and 19.44%+ Energy Regeneration Rate.",
+      "Light Cone order: Flowing Nightglow, But the Battle Isn't Over, For Tomorrow's Journey, with Meshing Cogs as a specialist energy option."
+    ]
+  }
+}

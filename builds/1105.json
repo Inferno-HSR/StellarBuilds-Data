@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1105",
+  "name": "Natasha",
+  "role": "SUSTAIN",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "125",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "114",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "101",
+        "pieces": 4,
+        "priority": 4
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "320",
+        "pieces": 2,
+        "priority": 5
+      }
+    ],
+    "mainStats": {
+      "BODY": "OUTGOING_HEALING",
+      "FEET": "SPD",
+      "SPHERE": "HP_PERCENT",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "HP_PERCENT",
+      "EFFECT_RES",
+      "DEF_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23017",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23013",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21000",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21014",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21021",
+        "priority": 5
+      },
+      {
+        "lightConeId": "20015",
+        "priority": 6
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 5650.0,
+        "minTarget": 5200.0,
+        "maxTarget": 6100.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 900.0,
+        "minTarget": 800.0,
+        "maxTarget": 1000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "minTarget": 134.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ENERGY_REGEN",
+        "target": 19.44,
+        "minTarget": 19.44,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Warrior Goddess of Sun and Thunder is Prydwen's top healer relic set; Messenger Traversing Hackerspace is the next supportive option. Passerby of Wandering Cloud is useful when the team needs an extra starting Skill Point.",
+      "Fleet of the Ageless is the default planar set for ATK-scaling teams. Broken Keel requires 30% Effect RES; Penacony, Lushaka and Giant Tree are situational alternatives.",
+      "Main stats: Outgoing Healing body, SPD feet, HP% sphere and Energy Regeneration Rate rope. HP% body is an alternative.",
+      "Prydwen Light Cone ranking: Night of Fright, Time Waits for No One, Post-Op Conversation, Perfect Timing. Quid Pro Quo and Multiplication are specialist utility options.",
+      "Endgame targets: 5200–6100+ HP, 800–1000+ DEF, 134/143/160 SPD and 19.44%+ Energy Regeneration Rate."
+    ]
+  }
+}

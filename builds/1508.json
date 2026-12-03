@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1508",
+  "name": "Rin Tohsaka",
+  "role": "SUB_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "108",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "115",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 3
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 4
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "326",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "324",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "QUANTUM_DMG",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23061",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23040",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23044",
+        "priority": 3
+      },
+      {
+        "lightConeId": "24004",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21034",
+        "priority": 5
+      },
+      {
+        "lightConeId": "21013",
+        "priority": 6
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "ATK",
+        "target": 2750.0,
+        "minTarget": 2500.0,
+        "maxTarget": 3000.0
+      },
+      {
+        "stat": "SPD",
+        "target": 145.0,
+        "minTarget": 135.0,
+        "maxTarget": 160.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 95.0,
+        "minTarget": 90.0,
+        "maxTarget": 100.0,
+        "condition": "IN_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 120.0,
+        "minTarget": 120.0
+      },
+      {
+        "stat": "ENERGY_REGEN",
+        "target": 122.0,
+        "minTarget": 119.44,
+        "maxTarget": 124.44,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Role is set to SUB_DPS as a flexible default; Rin can also be built as MAIN_DPS. Prydwen distinguishes the two stat targets and planar choices.",
+      "Genius of Brilliant Stars (4-piece) is best against Quantum-weak enemies. The Ashblazing Grand Duke (4-piece) gains value with Archer because Rin's Joint Follow-up ATK can build its ATK stacks. Scholar Lost in Erudition (4-piece) is a generic Skill-focused alternative; Eagle of Twilight Line is a speed-tuning option.",
+      "Penacony, Land of the Dreams is the leading support/Sub-DPS planar choice with Archer. City of Converging Stars and Lushaka are further support options. Tengoku@Livestream is the specialist Main DPS option.",
+      "Main stats: CRIT Rate, SPD (or ATK% for Main DPS), Quantum DMG, Energy Regeneration Rate (or ATK% for Main DPS).",
+      "Stat targets follow Prydwen: 2,500–3,000+ ATK; base SPD for Main DPS or 135–160 SPD for Sub-DPS; 90–100% CRIT Rate in combat; 120% CRIT DMG pre-combat; 119.44–124.44% Energy Regeneration for Sub-DPS or 100% for Main DPS.",
+      "Light Cone order follows Prydwen: Flickering Stars, Life Should Be Cast to Flames, Into the Unreachable Veil, Eternal Calculus, Today Is Another Peaceful Day, and Make the World Clamor as a specialist Sub-DPS option."
+    ]
+  }
+}

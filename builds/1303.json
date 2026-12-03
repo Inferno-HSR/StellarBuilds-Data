@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1303",
+  "name": "Ruan Mei",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "118",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "114",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "119",
+        "pieces": 4,
+        "priority": 3
+      },
+      {
+        "setId": "118",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "308",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "mainStats": {
+      "BODY": "HP_PERCENT",
+      "FEET": "SPD",
+      "SPHERE": "HP_PERCENT",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "BREAK_EFFECT",
+      "SPD",
+      "HP_PERCENT",
+      "DEF_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23019",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21056",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21004",
+        "priority": 3
+      },
+      {
+        "lightConeId": "20012",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21018",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "BREAK_EFFECT",
+        "target": 180.0,
+        "minTarget": 160.0,
+        "maxTarget": 180.0,
+        "condition": "IN_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "minTarget": 134.0
+      },
+      {
+        "stat": "ENERGY_REGEN",
+        "target": 119.44,
+        "minTarget": 119.44
+      }
+    ],
+    "notes": [
+      "Watchmaker, Master of Dream Machinations (4-piece) is Prydwen's top relic set for Break-focused teams. Messenger Traversing Hackerspace (4-piece) is a strong general supportive alternative; Thief of Shooting Meteor (4-piece) is another Break-focused option.",
+      "Sprightly Vonwacq is the leading planar option for opening action advance and Energy Regeneration. Fleet of the Ageless is a good ATK-team alternative; Penacony is useful when supporting Ice teammates.",
+      "Main stats: HP% body, SPD feet, HP% or DEF% sphere, Energy Regeneration Rate rope. Break Effect rope is an alternative if Energy requirements are already met.",
+      "Break Effect is the key stat. Reach at least 160% to meet her major trace threshold; 180% Break Effect in combat maximizes the additional DMG bonus from her A6. Aim for 134+ SPD or the speed breakpoint required by the team.",
+      "Light Cone order follows Prydwen: Past Self in Mirror, In Pursuit of the Wind (especially Break teams), Memories of the Past (high superimposition helps 3-turn rotations), Meshing Cogs, and Dance! Dance! Dance! as a specialist option."
+    ]
+  }
+}

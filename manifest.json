@@ -222,6 +222,54 @@
 	"1413": {
       "file": "builds/1413.json",
       "revision": 1
-    }
+    },
+	"1223": {
+      "file": "builds/1223.json",
+      "revision": 1
+    },
+	"1404": {
+      "file": "builds/1404.json",
+      "revision": 1
+    },
+	"1105": {
+      "file": "builds/1105.json",
+      "revision": 1
+    },
+	"1106": {
+      "file": "builds/1106.json",
+      "revision": 1
+    },
+	"1408": {
+      "file": "builds/1408.json",
+      "revision": 1
+    },
+	"1503": {
+      "file": "builds/1503.json",
+      "revision": 1
+    },
+	"1201": {
+      "file": "builds/1201.json",
+      "revision": 1
+    },
+	"1317": {
+      "file": "builds/1317.json",
+      "revision": 1
+    },
+	"1508": {
+      "file": "builds/1508.json",
+      "revision": 1
+    },
+	"1303": {
+      "file": "builds/1303.json",
+      "revision": 1
+    },
+	"1309": {
+      "file": "builds/1309.json",
+      "revision": 1
+    },
+	"1512": {
+      "file": "builds/1512.json",
+      "revision": 1
+    },
   }
 }
