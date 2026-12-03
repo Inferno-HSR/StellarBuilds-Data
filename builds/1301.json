@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1301",
+  "name": "Gallagher",
+  "role": "SUSTAIN",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "125",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "121",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "118",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "119",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "111",
+        "pieces": 2,
+        "priority": 6
+      },
+      {
+        "setId": "101",
+        "pieces": 2,
+        "priority": 7
+      },
+      {
+        "setId": "130",
+        "pieces": 2,
+        "priority": 8
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "316",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "307",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 6
+      },
+      {
+        "setId": "320",
+        "pieces": 2,
+        "priority": 7
+      }
+    ],
+    "mainStats": {
+      "BODY": "OUTGOING_HEALING",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "HP_PERCENT",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "BREAK_EFFECT",
+      "EFFECT_RES",
+      "HP_PERCENT",
+      "DEF_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23032",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21021",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21000",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21035",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21055",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 4500.0,
+        "minTarget": 4300.0,
+        "maxTarget": 4700.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "DEF",
+        "target": 800.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "BREAK_EFFECT",
+        "target": 150.0,
+        "condition": "ENDGAME"
+      }
+    ],
+    "notes": [
+      "Prydwen ranks Warrior Goddess of Sun and Thunder (4-piece) first: its team-wide CRIT DMG buff helps CRIT teams, while its SPD bonus can also be useful in Break teams.",
+      "For flexible 2-piece builds, Prydwen lists Messenger, Sacerdos, Watchmaker, Iron Cavalry, Thief, Passerby, Diviner and Warrior Goddess as mix-and-match options. Iron Cavalry (4-piece) and Thief (4-piece) are specialist Break options.",
+      "Prydwen main stats: Outgoing Healing body, SPD feet, HP% >= DEF% sphere, Energy Regeneration Rate rope.",
+      "Prydwen substat priority: SPD > Break Effect > Effect RES > HP% = DEF%. Build as much SPD as practical, then Break Effect up to 150%.",
+      "Prydwen endgame targets: 4300-4700+ HP, 800+ DEF, 134 / 143 / 160 SPD (134 recommended), and around 60% Break Effect as a baseline; Break Effect has value up to 150% because it converts into Outgoing Healing.",
+      "Planar priority is Forge of the Kalpagni Lantern first, then Talia if Gallagher can reach 145 SPD. Fleet, Broken Keel (30% Effect RES), Penacony, Lushaka and Giant Tree are team or utility alternatives."
+    ]
+  }
+}

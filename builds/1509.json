@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1509",
+  "name": "Gilgamesh",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "108",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 3
+      },
+      {
+        "setId": "115",
+        "pieces": 4,
+        "priority": 4
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "328",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "326",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "314",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "ATK_PERCENT",
+      "PLANAR_SPHERE": "LIGHTNING_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT",
+      "SPD"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23062",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23045",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23044",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21058",
+        "priority": 4
+      },
+      {
+        "lightConeId": "24000",
+        "priority": 5
+      },
+      {
+        "lightConeId": "21012",
+        "priority": 6
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "ATK",
+        "target": 3250.0,
+        "minTarget": 3000.0,
+        "maxTarget": 3500.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "SPD",
+        "target": 97.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 95.0,
+        "minTarget": 90.0,
+        "maxTarget": 100.0,
+        "condition": "IN_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 120.0,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Prydwen's first listed relic option is Genius of Brilliant Stars, calculated against Quantum-weak enemies; it can also be competitive outside that matchup but may overcap DEF ignore with additional DEF Shred. Scholar Lost in Erudition is the next general option.",
+      "The Ashblazing Grand Duke (4-piece) is conditional: Prydwen says it only works with Saber or E2 Mortenax Blade. Eagle of Twilight Line (4-piece) is a niche option for teams where extra turns help trigger Joint Follow-Up ATKs.",
+      "Prydwen ranks Cosmic Life Sciences Institute first for personal damage; its 32% DMG bonus depends on Gilgamesh's 360 Max Energy. City of Converging Stars is a strong Saber pairing option, while Izumo provides CRIT Rate.",
+      "Prydwen main stats: CRIT Rate body, ATK% feet, Lightning DMG sphere, ATK% rope. Substats: CRIT Rate until 100% in combat > CRIT DMG > ATK% > SPD.",
+      "Prydwen endgame targets: 3000-3500+ ATK, base SPD (97), 90-100% in-combat CRIT Rate, and 120% pre-combat CRIT DMG.",
+      "Gilgamesh ID 1509, Cosmic Life Sciences Institute set ID 328, and signature Light Cone I Am As You Behold ID 23062 were verified externally because they are not present in the uploaded game-data files. Update those local JSON databases before relying on database lookups for these entries."
+    ]
+  }
+}
