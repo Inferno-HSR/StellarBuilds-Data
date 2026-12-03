@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1101",
+  "name": "Bronya",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "121",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "114",
+        "pieces": 4,
+        "priority": 3
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 4
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "308",
+        "pieces": 2,
+        "priority": 5
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_DAMAGE",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "HP_PERCENT",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_DAMAGE",
+      "HP",
+      "DEF",
+      "EFFECT_RES"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23034",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23003",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21025",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21018",
+        "priority": 4
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3500.0,
+        "minTarget": 3000.0,
+        "maxTarget": 4000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 950.0,
+        "minTarget": 800.0,
+        "maxTarget": 1100.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 160.0,
+        "minTarget": 134.0,
+        "condition": "SPEED_TUNING"
+      },
+      {
+        "stat": "ENERGY_REGEN",
+        "target": 19.44,
+        "condition": "PERCENT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 190.0,
+        "minTarget": 175.0,
+        "maxTarget": 210.0,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "EFFECT_RES",
+        "target": 30.0,
+        "condition": "BROKEN_KEEL_PERCENT"
+      }
+    ],
+    "notes": [
+      "Primary source: Prydwen Bronya guide, checked 2026-12-03.",
+      "Main stats: CRIT DMG body; SPD feet; HP% > DEF% sphere; Energy Regeneration Rate rope.",
+      "Substat priority: SPD until breakpoint > CRIT DMG > HP = DEF > Effect RES. Broken Keel requires 30% Effect RES.",
+      "Speed tuning options: run 1-2 SPD below the main DPS for the -1 setup, or build 160+ SPD for a fast SP-neutral rotation. Do not treat these as simultaneous targets.",
+      "Sacerdos' Relived Ordeal is the primary 4-piece set. Messenger 4-piece is a specialist team-wide option but can disrupt -1 speed tuning; Eagle is a specialist action-advance option.",
+      "Broken Keel is the primary planar set. Fleet supports ATK-scaling teams; Penacony supports Wind carries; Lushaka supports one ATK-scaling carry; Vonwacq is a specialist opener/rotation option.",
+      "A Grounded Ascent is the top listed Light Cone; But the Battle Isn't Over and Past and Future are the next listed options. Dance! Dance! Dance! is specialist and can disrupt speed tuning."
+    ]
+  }
+}

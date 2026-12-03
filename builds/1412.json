@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1412",
+  "name": "Cerydra",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "121",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "121",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "130",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "125",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 6
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "ATK_PERCENT",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "ATK_PERCENT",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "ATK_PERCENT",
+      "ATK",
+      "HP",
+      "DEF",
+      "EFFECT_RES"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23048",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23026",
+        "priority": 2
+      },
+      {
+        "lightConeId": "22005",
+        "priority": 3
+      },
+      {
+        "lightConeId": "23021",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21011",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3750.0,
+        "minTarget": 3500.0,
+        "maxTarget": 4000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 1100.0,
+        "minTarget": 1000.0,
+        "maxTarget": 1200.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ATK",
+        "target": 4000.0,
+        "minTarget": 4000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 140.0,
+        "minTarget": 140.0,
+        "condition": "PRE_COMBAT_BREAKPOINT"
+      },
+      {
+        "stat": "SPD",
+        "target": 160.0,
+        "minTarget": 160.0,
+        "condition": "IN_COMBAT"
+      }
+    ],
+    "notes": [
+      "Primary source: Prydwen Cerydra guide, checked 2026-12-03.",
+      "Main stats: ATK% body; SPD > ATK% feet; ATK% sphere; Energy Regeneration Rate > ATK% rope.",
+      "Substat priority: SPD until desired Speed build > ATK% > flat ATK > defensive stats.",
+      "Aim for 4000+ ATK, 140+ SPD out of combat (160+ in combat), 3500-4000+ HP and 1000-1200+ DEF.",
+      "Sacerdos' Relived Ordeal is the best supportive 4-piece set. Its value increases in Phainon teams because he can snapshot its buffs. 2-piece alternatives include Messenger, Diviner of Distant Reach, Warrior Goddess of Sun and Thunder, Prisoner in Deep Confinement, and Musketeer of Wild Wheat.",
+      "Eagle of Twilight Line is a specialist 4-piece set for min-maxing action order and additional Coup de Main breakpoints.",
+      "Lushaka is the preferred planar set for hypercarry teams. Penacony is useful when supporting Wind carries such as Anaxa; Broken Keel and Fleet are alternatives.",
+      "Epoch Etched in Golden Blood is her signature and best in intended teams. Flowing Nightglow is a coordinated alternative; The Forever Victual is the free event option. Earthly Escapade and Planetary Rendezvous are specialist choices.",
+      "Flowing Nightglow can make ATK% rope more viable in some rotations; the default recommendation remains Energy Regeneration Rate."
+    ]
+  }
+}
