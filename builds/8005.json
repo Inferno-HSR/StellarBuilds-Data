@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "characterId": "8005",
+  "name": "Trailblazer • Harmony",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "118",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "111",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "308",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "316",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "307",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "HP_PERCENT",
+      "FEET": "SPD",
+      "SPHERE": "HP_PERCENT",
+      "ROPE": "BREAK_EFFECT"
+    },
+    "substatPriority": [
+      "SPD",
+      "BREAK_EFFECT",
+      "HP_PERCENT",
+      "DEF_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23019",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21018",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21056",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21004",
+        "priority": 4
+      },
+      {
+        "lightConeId": "20012",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "SPD",
+        "target": 145,
+        "minTarget": 134,
+        "maxTarget": 160,
+        "condition": "BREAKPOINTS"
+      },
+      {
+        "stat": "BREAK_EFFECT",
+        "target": 200,
+        "minTarget": 150,
+        "maxTarget": 250,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "HP",
+        "target": 4000,
+        "minTarget": 3500,
+        "maxTarget": 4500,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 1150,
+        "minTarget": 950,
+        "maxTarget": 1350,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Super Break support; maintain Ultimate uptime and stack SPD before additional Break Effect.",
+      "Use an Energy Regeneration rope instead of Break Effect if Ultimate uptime is unreliable, especially before E6 or without S5 Memories of the Past/Meshing Cogs.",
+      "Subspace ASC Center is Prydwen's first-choice planar set but is absent from the supplied local relic_sets.json, so it is intentionally not referenced by ID.",
+      "Sprightly Vonwacq is the strongest validated local planar alternative; Forge of the Kalpagni Lantern is conditional on Fire Weakness or an eligible Fire teammate."
+    ]
+  }
+}

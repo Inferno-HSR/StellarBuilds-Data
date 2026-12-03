@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1004",
+  "name": "Welt",
+  "role": "SUB_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "121",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "130",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "125",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "117",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "308",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "303",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "318",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "314",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "309",
+        "pieces": 2,
+        "priority": 6
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "IMAGINARY_DMG",
+      "ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "EFFECT_HIT_RATE",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23043",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21061",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21015",
+        "priority": 3
+      },
+      {
+        "lightConeId": "22000",
+        "priority": 4
+      },
+      {
+        "lightConeId": "23007",
+        "priority": 5
+      },
+      {
+        "lightConeId": "23024",
+        "priority": 6
+      },
+      {
+        "lightConeId": "23029",
+        "priority": 7
+      },
+      {
+        "lightConeId": "23004",
+        "priority": 8
+      },
+      {
+        "lightConeId": "21001",
+        "priority": 9
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "EFFECT_HIT_RATE",
+        "target": 75,
+        "minTarget": 70,
+        "maxTarget": 80,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "ATK",
+        "target": 2400,
+        "minTarget": 2200,
+        "maxTarget": 2600,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134,
+        "minTarget": 134,
+        "maxTarget": 170,
+        "condition": "BREAKPOINTS"
+      }
+    ],
+    "notes": [
+      "Prydwen's recommended general direction after the Effect RES changes is DPS Welt with some Effect Hit Rate; this profile uses CRIT Rate, SPD, Imaginary DMG and ATK% main stats.",
+      "Aim for 70–80% Effect Hit Rate and 2200–2600+ ATK. SPD is team-dependent: 134 is a common breakpoint, while the Lies Dance on the Breeze support option assumes 170 SPD.",
+      "Eagle of Twilight Line 4pc is the best option for maximizing Welt's turns when his Ultimate can be used every 2–3 turns. Messenger 2pc plus a suitable flex set is a practical alternative.",
+      "Pioneer Diver of Dead Waters is listed as the specialist DPS relic option.",
+      "For support Welt, switch to Effect Hit Rate body, SPD feet, HP% sphere and Energy Regeneration rope; the LC Lies Dance on the Breeze is the top support option if 170 SPD is reached.",
+      "Lushaka and Vonwacq are the primary support planar options; Pan-Cosmic, BananAmusement Park (only with DHPT), Izumo (with another Nihility teammate) and Rutilant are DPS alternatives."
+    ]
+  }
+}

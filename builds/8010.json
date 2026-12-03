@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "characterId": "8010",
+  "name": "Trailblazer • Elation",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "131",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "130",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 3
+      },
+      {
+        "setId": "114",
+        "pieces": 4,
+        "priority": 4
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "308",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "326",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "ATK_PERCENT",
+      "ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "HP_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23054",
+        "priority": 1
+      },
+      {
+        "lightConeId": "24006",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21064",
+        "priority": 3
+      },
+      {
+        "lightConeId": "22007",
+        "priority": 4
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "ATK",
+        "target": 2200,
+        "minTarget": 2200,
+        "maxTarget": 2400,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 160,
+        "minTarget": 160,
+        "maxTarget": 180,
+        "condition": "BREAKPOINTS"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 90,
+        "minTarget": 80,
+        "maxTarget": 100,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 100,
+        "minTarget": 100,
+        "maxTarget": 120,
+        "condition": "PRE_COMBAT_PERCENT"
+      }
+    ],
+    "notes": [
+      "Elation archetype support; prioritize SPD over personal offensive stats.",
+      "When She Decided to See is Prydwen's top Light Cone; Elation Brimming With Blessings is the accessible Herta Store alternative.",
+      "Dreamlit Actor is the preferred team-buffing relic set; Diviner of Distant Reach is a strong efficient alternative.",
+      "Use Lushaka mainly when supporting Sparxie; most other Elation damage dealers do not benefit much from ATK."
+    ]
+  }
+}

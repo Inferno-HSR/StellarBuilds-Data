@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "characterId": "8002",
+  "name": "Trailblazer • Destruction",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "105",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "117",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "309",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "311",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "301",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "PHYSICAL_DMG",
+      "ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "BREAK_EFFECT",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "24000",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21012",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21042",
+        "priority": 3
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "CRIT_RATE",
+        "target": 68,
+        "minTarget": 65,
+        "maxTarget": 70,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 125,
+        "minTarget": 120,
+        "maxTarget": 130,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "ATK",
+        "target": 2400,
+        "minTarget": 2000,
+        "maxTarget": 2800,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134,
+        "minTarget": 134,
+        "maxTarget": 143,
+        "condition": "BREAKPOINTS"
+      }
+    ],
+    "notes": [
+      "Physical CRIT DPS setup; prioritize a balanced CRIT Rate/CRIT DMG ratio.",
+      "For a Break-oriented variant, increase BREAK_EFFECT while retaining enough SPD.",
+      "Prydwen recommends 134 SPD as the practical breakpoint; base-Speed setups are possible with a hyperspeed Sparkle."
+    ]
+  }
+}

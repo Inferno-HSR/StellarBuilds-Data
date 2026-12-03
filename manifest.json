@@ -330,6 +330,58 @@
 	"1225": {
       "file": "builds/1225.json",
       "revision": 1
+    },
+	"8001": {
+      "file": "builds/8001.json",
+      "revision": 1
+    },
+	"8002": {
+      "file": "builds/8002.json",
+      "revision": 1
+    },
+	"8003": {
+      "file": "builds/8003.json",
+      "revision": 1
+    },
+	"8004": {
+      "file": "builds/8004.json",
+      "revision": 1
+    },
+	"8005": {
+      "file": "builds/8005.json",
+      "revision": 1
+    },
+	"8006": {
+      "file": "builds/8006.json",
+      "revision": 1
+    },
+	"8007": {
+      "file": "builds/8007.json",
+      "revision": 1
+    },
+	"8008": {
+      "file": "builds/8008.json",
+      "revision": 1
+    },
+	"8009": {
+      "file": "builds/8009.json",
+      "revision": 1
+    },
+	"8010": {
+      "file": "builds/8010.json",
+      "revision": 1
+    },
+	"1004": {
+      "file": "builds/1004.json",
+      "revision": 1
+    },
+	"1214": {
+      "file": "builds/1214.json",
+      "revision": 1
+    },
+	"1403": {
+      "file": "builds/1403.json",
+      "revision": 1
     }
   }
 }

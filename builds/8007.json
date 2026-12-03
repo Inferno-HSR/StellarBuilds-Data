@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "characterId": "8007",
+  "name": "Trailblazer • Remembrance",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "127",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "121",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "130",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "125",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "323",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "308",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_DAMAGE",
+      "FEET": "SPD",
+      "SPHERE": "ICE_DMG",
+      "ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_DAMAGE",
+      "EFFECT_RES"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23052",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23042",
+        "priority": 2
+      },
+      {
+        "lightConeId": "22006",
+        "priority": 3
+      },
+      {
+        "lightConeId": "24005",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21050",
+        "priority": 5
+      },
+      {
+        "lightConeId": "20021",
+        "priority": 6
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "SPD",
+        "target": 160,
+        "minTarget": 160,
+        "maxTarget": 180,
+        "condition": "BREAKPOINTS"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 200,
+        "minTarget": 180,
+        "maxTarget": 220,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "HP",
+        "target": 3400,
+        "minTarget": 3000,
+        "maxTarget": 3800,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 1200,
+        "minTarget": 1000,
+        "maxTarget": 1400,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ENERGY_REGEN",
+        "target": 122,
+        "minTarget": 119.44,
+        "maxTarget": 124.44,
+        "condition": "PRE_COMBAT_PERCENT"
+      }
+    ],
+    "notes": [
+      "General support build: high SPD, CRIT DMG and Energy Regeneration to maximize Mem's support uptime.",
+      "World-Remaking Deliverer is the primary team-buffing 4-piece set when SPD is not the overriding concern; high-SPD 2-piece combinations are a valid alternative.",
+      "Amphoreus, The Eternal Land is the general planar choice when no other ally already holds it.",
+      "If using Broken Keel instead, reach 30% Effect RES; Ice DMG sphere is the default listed main stat, with HP% or DEF% as defensive alternatives.",
+      "Fly Into a Pink Tomorrow is an excellent free option and especially valuable for the Trailblazer's sub-DPS setup with Cyrene."
+    ]
+  }
+}

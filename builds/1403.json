@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1403",
+  "name": "Tribbie",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "124",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "113",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 3
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 4
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "319",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "308",
+        "pieces": 2,
+        "priority": 6
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "HP_PERCENT",
+      "SPHERE": "HP_PERCENT",
+      "ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "HP_PERCENT",
+      "HP"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23038",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21018",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21004",
+        "priority": 3
+      },
+      {
+        "lightConeId": "20012",
+        "priority": 4
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 5000,
+        "minTarget": 4000,
+        "maxTarget": 6000,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 85,
+        "minTarget": 80,
+        "maxTarget": 90,
+        "condition": "IN_COMBAT_PERCENT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 170,
+        "minTarget": 160,
+        "maxTarget": 180,
+        "condition": "IN_COMBAT_PERCENT"
+      },
+      {
+        "stat": "ENERGY_REGEN",
+        "target": 124.4,
+        "minTarget": 100,
+        "maxTarget": 124.4,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "SPD",
+        "target": 95,
+        "minTarget": 0,
+        "maxTarget": 95,
+        "condition": "SLOW_POET_BUILD"
+      }
+    ],
+    "notes": [
+      "Primary recommendation is the slow damage-focused Poet of Mourning Collapse build; keep pre-combat SPD below 95 to activate its stronger CRIT Rate condition.",
+      "Use HP% feet and sphere, CRIT body, and Energy Regeneration rope. CRIT Rate, CRIT DMG and HP% are the main substats.",
+      "Aim for 4000–6000+ HP, 80–90% CRIT Rate in combat, 160–180% CRIT DMG in combat, and 100–124.4% Energy Regeneration.",
+      "For a fast Tribbie, use SPD feet and SPD substats to the desired breakpoint; this is a distinct setup and should not be combined with the slow Poet threshold.",
+      "Bone Collection's Serene Demesne is the damage planar when reaching 5000 HP; Lushaka, Penacony, Fleet and Vonwacq are support-oriented alternatives depending on team and energy needs."
+    ]
+  }
+}

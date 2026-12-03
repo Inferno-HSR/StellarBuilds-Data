@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1214",
+  "name": "Xueyi",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "108",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "111",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "111",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "116",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "120",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "118",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "307",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "301",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "311",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "ATK_PERCENT",
+      "ROPE": "BREAK_EFFECT"
+    },
+    "substatPriority": [
+      "SPD",
+      "BREAK_EFFECT",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "21042",
+        "priority": 1
+      },
+      {
+        "lightConeId": "24000",
+        "priority": 2
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3200,
+        "minTarget": 3200,
+        "maxTarget": 4000,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 800,
+        "minTarget": 800,
+        "maxTarget": 1100,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ATK",
+        "target": 2200,
+        "minTarget": 2000,
+        "maxTarget": 2400,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 65,
+        "minTarget": 60,
+        "maxTarget": 70,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 130,
+        "minTarget": 120,
+        "maxTarget": 140,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "BREAK_EFFECT",
+        "target": 125,
+        "minTarget": 100,
+        "maxTarget": 150,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134,
+        "minTarget": 134,
+        "maxTarget": 160,
+        "condition": "BREAKPOINTS"
+      }
+    ],
+    "notes": [
+      "Xueyi's damage scales strongly with Break Effect, but she still needs a balanced CRIT ratio; do not stack Break Effect at the expense of all offensive stats.",
+      "Genius of Brilliant Stars 4pc is Prydwen's top relic option against Quantum-weak enemies; Thief of Shooting Meteor 4pc is the general alternative.",
+      "Use Talia: Kingdom of Banditry when reaching its 145 SPD condition; Space Sealing Station and Inert Salsotto are alternatives.",
+      "Prydwen's recommended main stats are CRIT Rate or CRIT DMG body, SPD or ATK% feet, ATK% or Quantum DMG sphere, and Break Effect rope.",
+      "Target 100–150% Break Effect, 60–70% CRIT Rate, 120–140% CRIT DMG and 134 SPD when possible.",
+      "Indelible Promise S5 is ranked slightly above On the Fall of an Aeon S5 in Prydwen's comparison."
+    ]
+  }
+}
