@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1210",
+  "name": "Guinaifen",
+  "role": "SUB_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "116",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "119",
+        "pieces": 4,
+        "priority": 3
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "121",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "107",
+        "pieces": 2,
+        "priority": 6
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 7
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "311",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "316",
+        "pieces": 2,
+        "priority": 6
+      }
+    ],
+    "mainStats": {
+      "BODY": "ATK_PERCENT",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "FIRE_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "EFFECT_HIT_RATE",
+      "SPD",
+      "ATK_PERCENT",
+      "HP_PERCENT",
+      "DEF_PERCENT",
+      "BREAK_EFFECT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23043",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23029",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21015",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21008",
+        "priority": 4
+      },
+      {
+        "lightConeId": "24003",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "EFFECT_HIT_RATE",
+        "target": 67.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "SPD",
+        "target": 160.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "ATK",
+        "target": 3000.0,
+        "condition": "ENDGAME"
+      }
+    ],
+    "notes": [
+      "Prydwen's general recommendation is 2-piece Messenger Traversing Hackerspace with a flexible 2-piece bonus. Its listed flex options include Sacerdos, Pioneer, Firesmith, Musketeer, Prisoner and Wind-Soaring Valorous.",
+      "For damage-focused DoT teams, Prydwen lists Prisoner in Deep Confinement (4-piece) as an exceptional option when the team can consistently maintain 3 DoTs on enemies. Iron Cavalry (4-piece) is only for Super Break teams where another teammate enables that playstyle.",
+      "Prydwen main-stat options: ATK% >= Effect Hit Rate body; SPD feet; Fire DMG >= ATK% sphere; ATK% rope. This profile chooses ATK% body and Fire DMG sphere as the damage-oriented default.",
+      "Prydwen substat priority from its current build notes: Effect Hit Rate (aim for 67%) > SPD breakpoint > ATK% > defensive stats / Break Effect.",
+      "Prydwen's specialist planar options include Fleet of the Ageless, Broken Keel (requires 30% Effect RES), Penacony and Lushaka; Glamoth and Forge of the Kalpagni Lantern are damage or speed alternatives depending on setup.",
+      "The profile's SPD target of 160 is an aspirational high-speed breakpoint, not a mandatory minimum. Effect Hit Rate around 67% is the key debuff consistency target."
+    ]
+  }
+}

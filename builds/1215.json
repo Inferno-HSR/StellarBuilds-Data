@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1215",
+  "name": "Hanya",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "114",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "121",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "121",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "130",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "125",
+        "pieces": 2,
+        "priority": 6
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 7
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "308",
+        "pieces": 2,
+        "priority": 5
+      }
+    ],
+    "mainStats": {
+      "BODY": "HP_PERCENT",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "HP_PERCENT",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "HP_PERCENT",
+      "DEF_PERCENT",
+      "BREAK_EFFECT",
+      "EFFECT_RES"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "21018",
+        "priority": 1
+      },
+      {
+        "lightConeId": "20012",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23003",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21011",
+        "priority": 4
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3950.0,
+        "minTarget": 3500.0,
+        "maxTarget": 4400.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "DEF",
+        "target": 1000.0,
+        "minTarget": 700.0,
+        "maxTarget": 1300.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "SPD",
+        "target": 170.0,
+        "minTarget": 165.0,
+        "maxTarget": 175.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "ENERGY_REGEN",
+        "target": 19.44,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "EFFECT_RES",
+        "target": 30.0,
+        "condition": "ENDGAME"
+      }
+    ],
+    "notes": [
+      "Prydwen ranks Messenger Traversing Hackerspace (4-piece) first, followed by Sacerdos' Relived Ordeal (4-piece). Sacerdos is harder for Hanya to maintain because she can apply its buff only with her Ultimate.",
+      "Prydwen's flexible 2-piece choices are Sacerdos, Diviner of Distant Reach and Warrior Goddess of Sun and Thunder. Eagle of Twilight Line is a specialist set for faster Ultimate rotations and action-advance breakpoints.",
+      "Prydwen planar ranking: Broken Keel first (requires at least 30% Effect RES), Fleet for ATK-scaling teams, Penacony for same-element teams, and Lushaka for supporting one ATK-scaling DPS. Sprightly Vonwacq is a specialist opening/rotation option.",
+      "Prydwen main stats: HP% > DEF% body; SPD feet; HP% > DEF% sphere; Energy Regeneration Rate rope.",
+      "Prydwen substat priority: SPD > HP% = DEF% > Break Effect = Effect RES. SPD improves both Hanya's Ultimate buff and Skill Point generation.",
+      "Prydwen endgame targets: 3500-4400+ HP, 700-1300+ DEF, 165-175+ SPD and 19.44%+ Energy Regeneration Rate. If using Broken Keel, reach at least 30% Effect RES."
+    ]
+  }
+}
