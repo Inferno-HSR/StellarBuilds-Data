@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1111",
+  "name": "Luka",
+  "role": "SUB_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "116",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "111",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "105",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "322",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "307",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "mainStats": {
+      "BODY": "EFFECT_HIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "PHYSICAL_DMG",
+      "LINK_ROPE": "BREAK_EFFECT"
+    },
+    "substatPriority": [
+      "SPD",
+      "EFFECT_HIT_RATE",
+      "BREAK_EFFECT",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23043",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23006",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21001",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21008",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21015",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "ATK",
+        "target": 2600.0,
+        "minTarget": 2400.0,
+        "maxTarget": 2800.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 143.0,
+        "minTarget": 143.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "EFFECT_HIT_RATE",
+        "target": 67.0,
+        "minTarget": 67.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "BREAK_EFFECT",
+        "target": 60.0,
+        "minTarget": 0.0,
+        "maxTarget": 120.0,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Prydwen's build prioritizes SPD and Effect Hit Rate, followed by Break Effect and ATK%. Luka's Bleed damage and Break playstyle does not benefit from prioritizing CRIT stats.",
+      "Revelry by the Sea is the preferred planar set for DoT teams; Talia is the Break-focused alternative and requires 145 SPD.",
+      "Prydwen lists Lies Dance on the Breeze first, followed by Patience Is All You Need, Good Night and Sleep Well, Eyes of the Prey, and Resolution Shines As Pearls of Sweat.",
+      "For rope main stat, Break Effect is at least as valuable as ATK%; choose according to whether the build emphasizes Break or direct/DoT damage."
+    ]
+  }
+}

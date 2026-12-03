@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1222",
+  "name": "Lingsha",
+  "role": "SUSTAIN",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "119",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "105",
+        "pieces": 4,
+        "priority": 2
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "316",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "307",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "mainStats": {
+      "BODY": "OUTGOING_HEALING",
+      "FEET": "SPD",
+      "SPHERE": "ATK_PERCENT",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "BREAK_EFFECT",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23032",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21021",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21000",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21035",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21055",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3500.0,
+        "minTarget": 3400.0,
+        "maxTarget": 3600.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 800.0,
+        "minTarget": 800.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ATK",
+        "target": 2100.0,
+        "minTarget": 2000.0,
+        "maxTarget": 2200.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "BREAK_EFFECT",
+        "target": 100.0,
+        "minTarget": 100.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 151.0,
+        "minTarget": 151.0,
+        "maxTarget": 160.0,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Prydwen recommends Iron Cavalry Against the Scourge for Lingsha in Super Break teams; it is less valuable without a Super Break source.",
+      "Warrior Goddess of Sun and Thunder is the alternative 4-piece option for CRIT teams, and also offers Speed utility in Break teams.",
+      "Forge of the Kalpagni Lantern is the primary planar set for Break-focused Lingsha; Talia is an alternative if 145 SPD is reached.",
+      "Prydwen's default main stats are Outgoing Healing body, SPD feet, ATK% sphere, and Energy Regeneration Rate rope; Break Effect is an alternative rope.",
+      "Lingsha's A2 trace converts Break Effect into ATK and Outgoing Healing, with 200% Break Effect reaching its conversion caps; the endgame guide target is 100%+."
+    ]
+  }
+}

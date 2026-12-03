@@ -186,6 +186,30 @@
 	"1218": {
       "file": "builds/1218.json",
       "revision": 1
-    }
+    },
+	"1005": {
+      "file": "builds/1005.json",
+      "revision": 1
+    },
+	"1111": {
+      "file": "builds/1111.json",
+      "revision": 1
+    },
+	"1222": {
+      "file": "builds/1222.json",
+      "revision": 1
+    },
+	"1001": {
+      "file": "builds/1001.json",
+      "revision": 1
+    },
+	"1110": {
+      "file": "builds/1110.json",
+      "revision": 1
+    },
+	"1203": {
+      "file": "builds/1203.json",
+      "revision": 1
+    },
   }
 }

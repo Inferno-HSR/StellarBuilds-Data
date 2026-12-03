@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1005",
+  "name": "Kafka",
+  "role": "SUB_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "116",
+        "pieces": 4,
+        "priority": 2
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "322",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "mainStats": {
+      "BODY": "ATK_PERCENT",
+      "FEET": "SPD",
+      "SPHERE": "LIGHTNING_DMG",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "EFFECT_HIT_RATE",
+      "SPD",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "22000",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23006",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23043",
+        "priority": 3
+      },
+      {
+        "lightConeId": "23029",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21015",
+        "priority": 5
+      },
+      {
+        "lightConeId": "21001",
+        "priority": 6
+      },
+      {
+        "lightConeId": "21008",
+        "priority": 7
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "EFFECT_HIT_RATE",
+        "target": 75.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 160.0,
+        "minTarget": 160.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ATK",
+        "target": 2750.0,
+        "minTarget": 2500.0,
+        "maxTarget": 3000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "HP",
+        "target": 3000.0,
+        "minTarget": 3000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 900.0,
+        "minTarget": 900.0,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Prydwen's current guide emphasizes Kafka as a DoT-support enabler: prioritize 75% Effect Hit Rate, then Speed, then ATK%.",
+      "Eagle of Twilight Line is the preferred 4-piece set for frequent Ultimate use and more DoT detonations; Prisoner in Deep Confinement remains the personal-damage alternative.",
+      "Use an Energy Regeneration Rate rope as the default; ATK% is an alternative when preferred for personal damage.",
+      "Lushaka, the Sunken Seas is the leading supportive planar option in Prydwen's current guide."
+    ]
+  }
+}

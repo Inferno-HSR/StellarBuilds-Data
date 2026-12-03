@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1001",
+  "name": "March 7th",
+  "role": "SUSTAIN",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "128",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "103",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "125",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "304",
+        "pieces": 2,
+        "priority": 5
+      }
+    ],
+    "mainStats": {
+      "BODY": "EFFECT_HIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "DEF_PERCENT",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "EFFECT_HIT_RATE",
+      "DEF_PERCENT",
+      "EFFECT_RES",
+      "HP_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23023",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23005",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21002",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21009",
+        "priority": 4
+      },
+      {
+        "lightConeId": "24002",
+        "priority": 5
+      },
+      {
+        "lightConeId": "21030",
+        "priority": 6
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3000.0,
+        "minTarget": 3000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 2600.0,
+        "minTarget": 2600.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "minTarget": 134.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ENERGY_REGEN",
+        "target": 19.44,
+        "minTarget": 19.44,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "EFFECT_HIT_RATE",
+        "target": 70.0,
+        "minTarget": 70.0,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "This profile is for March 7th's original Preservation form (character ID 1001), not her Hunt form.",
+      "The Preservation build reference prioritizes shield strength, Speed and enough Effect Hit Rate for reliable Freeze; main stats are Effect Hit Rate body, SPD feet, DEF% sphere and Energy Regeneration Rate rope.",
+      "Self-Enshrouded Recluse is a strong shield-support set; Knight of Purity Palace is the defensive alternative. Warrior Goddess of Sun and Thunder is another option when E6 healing is available to activate its team buff.",
+      "Fleet of the Ageless supports ATK-scaling teams; Broken Keel requires 30% Effect RES for its team CRIT DMG bonus. Lushaka and Penacony are situational alternatives.",
+      "Icy Veins' current guide gives endgame targets of 3000+ HP, 2600+ DEF, 134+ SPD, 20% Energy Regeneration Rate and 70% Effect Hit Rate. These targets are reference goals, not mandatory minimums."
+    ]
+  }
+}
