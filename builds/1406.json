@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1406",
+  "name": "Cipher",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "121",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "130",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "125",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "117",
+        "pieces": 4,
+        "priority": 5
+      },
+      {
+        "setId": "108",
+        "pieces": 4,
+        "priority": 6
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "311",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "314",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 6
+      }
+    ],
+    "mainStats": {
+      "BODY": "EFFECT_HIT_RATE",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "QUANTUM_DMG",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "EFFECT_HIT_RATE",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23043",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21015",
+        "priority": 2
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "SPD",
+        "target": 170.0,
+        "minTarget": 170.0,
+        "condition": "IN_COMBAT"
+      },
+      {
+        "stat": "EFFECT_HIT_RATE",
+        "target": 39.0,
+        "minTarget": 39.0,
+        "condition": "SIGNATURE_OR_SKILL_PERCENT"
+      },
+      {
+        "stat": "EFFECT_HIT_RATE",
+        "target": 67.0,
+        "minTarget": 67.0,
+        "condition": "RESOLUTION_S5_PERCENT"
+      },
+      {
+        "stat": "HP",
+        "target": 3000.0,
+        "minTarget": 2800.0,
+        "maxTarget": 3200.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 1100.0,
+        "minTarget": 1000.0,
+        "maxTarget": 1200.0,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Primary source: Prydwen Cipher guide, last updated May 31, 2026.",
+      "Main stats: Body Effect Hit Rate = CRIT DMG; Feet SPD; Sphere Quantum DMG = ATK%; Rope Energy Regeneration Rate = ATK%. The JSON stores the first option in each pair.",
+      "Substat priority: SPD until desired breakpoint > Effect Hit Rate if desired > CRIT Rate = CRIT DMG > ATK% for damage; alternatively prioritize HP% >= DEF% for a more defensive support build.",
+      "Cipher must reach 170 SPD in combat to fully activate her A2 trace. 180 SPD is a useful Robin breakpoint; 200 SPD is a cycle breakpoint.",
+      "Effect Hit Rate is optional for general use: aim for 39% with signature/Skill debuffs, or 67% when using Resolution Shines As Pearls of Sweat S5.",
+      "Messenger Traversing Hackerspace 2-piece plus a flexible 2-piece is the general recommended route to reach SPD. Flexible 2-piece options include Sacerdos' Relived Ordeal, Diviner of Distant Reach, and Warrior Goddess of Sun and Thunder.",
+      "Pioneer Diver of Dead Waters 4-piece is the personal-damage option if 170 SPD can be reached without SPD set bonuses. Genius of Brilliant Stars 4-piece can be better against Quantum-weak enemies.",
+      "Lushaka is for supporting one ATK-scaling DPS; Penacony is for Quantum DPS teams; Fleet is a defensive/supportive ATK option. Glamoth, Izumo, and Inert Salsotto are sub-DPS options.",
+      "The Prydwen build guide currently lists Lies Dance on the Breeze S1 and Resolution Shines As Pearls of Sweat S5 as the two ranked Light Cone options."
+    ]
+  }
+}

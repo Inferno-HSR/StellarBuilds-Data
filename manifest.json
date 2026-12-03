@@ -75,16 +75,32 @@
       "file": "builds/1407.json",
       "revision": 1
     },
-	"1505": {
+	"1412": {
       "file": "builds/1412.json",
       "revision": 1
     },
+	"1505": {
+      "file": "builds/1505.json",
+      "revision": 1
+    },
 	"1507": {
-      "file": "builds/1412.json",
+      "file": "builds/1507.json",
       "revision": 1
     },
 	"1510": {
       "file": "builds/1412.json",
+      "revision": 1
+    },
+	"1107": {
+      "file": "builds/1107.json",
+      "revision": 1
+    },
+	"1406": {
+      "file": "builds/1406.json",
+      "revision": 1
+    },
+	"1415": {
+      "file": "builds/1415.json",
       "revision": 1
     }
   }
