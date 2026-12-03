@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1224",
+  "name": "March 7th",
+  "role": "SUB_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "102",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "112",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "112",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "117",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "122",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 6
+      },
+      {
+        "setId": "116",
+        "pieces": 2,
+        "priority": 7
+      },
+      {
+        "setId": "120",
+        "pieces": 2,
+        "priority": 8
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "309",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "314",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "311",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "316",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "IMAGINARY_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23001",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21010",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23016",
+        "priority": 3
+      },
+      {
+        "lightConeId": "24001",
+        "priority": 4
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 2800.0,
+        "minTarget": 2800.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 900.0,
+        "minTarget": 900.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ATK",
+        "target": 2350.0,
+        "minTarget": 2200.0,
+        "maxTarget": 2500.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 80.0,
+        "minTarget": 75.0,
+        "maxTarget": 85.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 160.0,
+        "minTarget": 150.0,
+        "maxTarget": 170.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 123.0,
+        "minTarget": 123.0,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "This is March 7th's Imaginary Hunt form (character ID 1224), not her original Preservation form or Evernight form.",
+      "The default profile is the CRIT damage build. Prydwen recommends Musketeer of Wild Wheat (4-piece); Wastelander of Banditry Desert (4-piece) is competitive only with reliable enemy debuffs.",
+      "Rutilant Arena is the generic planar best choice. Izumo requires another Hunt teammate; Glamoth is competitive at the relevant Speed breakpoints. Forge of the Kalpagni Lantern is the specialist Super Break option.",
+      "Main stats: CRIT Rate or CRIT DMG body, SPD or ATK% feet, Imaginary DMG or ATK% sphere, and ATK% rope. Substats prioritize SPD to breakpoint, then CRIT Rate/CRIT DMG, then ATK%.",
+      "CRIT build endgame targets (without E1 Shifu buff): 2800+ HP, 900+ DEF, 2200–2500+ ATK, 75–85% CRIT Rate, 150–170%+ CRIT DMG, and 123+ SPD (134 in combat).",
+      "Prydwen also lists Iron Cavalry Against the Scourge and Forge of the Kalpagni Lantern as specialist Super Break options; the Light Cone ranking for that playstyle is separate from the CRIT ranking."
+    ]
+  }
+}

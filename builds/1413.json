@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1413",
+  "name": "Evernight",
+  "role": "SUB_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "127",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "127",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "122",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "113",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "104",
+        "pieces": 2,
+        "priority": 5
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "319",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "321",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_DAMAGE",
+      "FEET": "HP_PERCENT",
+      "SPHERE": "ICE_DMG",
+      "LINK_ROPE": "HP_PERCENT"
+    },
+    "substatPriority": [
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "HP_PERCENT",
+      "SPD"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23049",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23040",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21052",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21057",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21054",
+        "priority": 5
+      },
+      {
+        "lightConeId": "23013",
+        "priority": 6
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 7500.0,
+        "minTarget": 7000.0,
+        "maxTarget": 8000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 65.0,
+        "minTarget": 65.0,
+        "maxTarget": 65.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 170.0,
+        "minTarget": 160.0,
+        "maxTarget": 180.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 99.0,
+        "minTarget": 99.0,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Profile uses the Sub-DPS role: To Evernight's Stars is Prydwen's clear best Light Cone for this playstyle, while Make Farewells More Beautiful is more competitive for Main DPS.",
+      "World-Remaking Deliverer (4-piece) is Evernight's best relic set for both Main DPS and Sub-DPS. If the 4-piece set has poor stats, combine its 2-piece bonus with Scholar Lost in Erudition, Longevous Disciple, or Hunter of Glacial Forest.",
+      "Bone Collection's Serene Demesne is the recommended planar set for all Evernight playstyles. Arcadia of Woven Dreams is an alternative for Main DPS with multiple Remembrance allies, not the preferred Sub-DPS choice.",
+      "Prydwen main stats: CRIT DMG body, HP% feet (Speed is an alternative), Ice DMG or HP% sphere, and HP% rope (Energy Regeneration Rate is an alternative).",
+      "Endgame targets: 7000–8000 HP, 65% CRIT Rate before Evernight's passive, 160–180%+ CRIT DMG before trace buffs, and 99+ SPD."
+    ]
+  }
+}

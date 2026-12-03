@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1312",
+  "name": "Misha",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "104",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "122",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "117",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "116",
+        "pieces": 2,
+        "priority": 6
+      },
+      {
+        "setId": "120",
+        "pieces": 2,
+        "priority": 7
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "311",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "309",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "ICE_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23044",
+        "priority": 1
+      },
+      {
+        "lightConeId": "24000",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21012",
+        "priority": 3
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3000.0,
+        "minTarget": 3000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 900.0,
+        "minTarget": 800.0,
+        "maxTarget": 1000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ATK",
+        "target": 2200.0,
+        "minTarget": 2000.0,
+        "maxTarget": 2400.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 67.5,
+        "minTarget": 65.0,
+        "maxTarget": 70.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 125.0,
+        "minTarget": 120.0,
+        "maxTarget": 130.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "minTarget": 134.0,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Prydwen ranks Scholar Lost in Erudition (4-piece) as Misha's best relic set, followed by Hunter of Glacial Forest (4-piece).",
+      "Firmament Frontline: Glamoth is the top planar option at 135+ SPD; Rutilant Arena is nearly equivalent at the same Speed threshold, while Inert Salsotto is another option.",
+      "Main stats: CRIT Rate or CRIT DMG body, SPD or ATK% feet, Ice DMG or ATK% sphere, and ATK% rope. Substats prioritize reaching a Speed breakpoint, then CRIT Rate/CRIT DMG, then ATK%.",
+      "Prydwen endgame targets: 3000+ HP, 800–1000+ DEF, 2000–2400+ ATK, 65–70%+ CRIT Rate, 120–130%+ CRIT DMG, and either base Speed with hyperspeed Sparkle/Bronya or 134+ SPD.",
+      "Misha's A4 trace grants 60% Effect Hit Rate during his Ultimate, so this build does not prioritize Effect Hit Rate as a permanent stat."
+    ]
+  }
+}
