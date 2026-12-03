@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1307",
+  "name": "Black Swan",
+  "role": "SUB_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "116",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "117",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "322",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "303",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "mainStats": {
+      "BODY": "EFFECT_HIT_RATE",
+      "FEET": "ATK_PERCENT",
+      "PLANAR_SPHERE": "WIND_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "EFFECT_HIT_RATE",
+      "SPD",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23022",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23029",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21008",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21041",
+        "priority": 4
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "EFFECT_HIT_RATE",
+        "target": 120.0,
+        "minTarget": 120.0,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "minTarget": 134.0,
+        "maxTarget": 160.0,
+        "condition": "BREAKPOINTS"
+      },
+      {
+        "stat": "ATK",
+        "target": 3100.0,
+        "minTarget": 3100.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "HP",
+        "target": 2900.0,
+        "minTarget": 2800.0,
+        "maxTarget": 3000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 850.0,
+        "minTarget": 800.0,
+        "maxTarget": 900.0,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Primary source: Prydwen Black Swan guide, checked 2026-12-03.",
+      "Prydwen main stats: Effect Hit Rate body, ATK% feet, Wind DMG sphere, ATK% rope.",
+      "Prydwen substat priority: Effect Hit Rate until 120% > SPD until desired breakpoint > ATK%.",
+      "Revelry by the Sea is the preferred Planar set when 120% Effect Hit Rate can be reached without Pan-Cosmic Commercial Enterprise. Use Pan-Cosmic when its Effect Hit Rate is needed to reach 120%.",
+      "Pioneer Diver of Dead Waters is listed as a flexible 2-piece option; combine its 2-piece bonus with another suitable 2-piece set if a strong 4-piece Prisoner set is unavailable.",
+      "Why Does the Ocean Sing is a specialist Light Cone: not recommended for E0 Black Swan, but can offer competitive team performance in suitable E1+ DoT teams.",
+      "Endgame references: HP 2800-3000+, DEF 800-900+, ATK 3100+, Effect Hit Rate 120%, SPD 134 or 160."
+    ]
+  }
+}

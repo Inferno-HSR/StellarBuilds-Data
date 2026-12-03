@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1304",
+  "name": "Aventurine",
+  "role": "SUSTAIN",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "128",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "103",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "103",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 5
+      }
+    ],
+    "mainStats": {
+      "BODY": "DEF_PERCENT",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "DEF_PERCENT",
+      "LINK_ROPE": "DEF_PERCENT"
+    },
+    "substatPriority": [
+      "DEF_PERCENT",
+      "SPD",
+      "CRIT_DAMAGE",
+      "CRIT_RATE",
+      "EFFECT_RES"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23023",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21053",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23005",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21002",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21043",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 2950.0,
+        "minTarget": 2900.0,
+        "maxTarget": 3000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 4000.0,
+        "minTarget": 4000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 75.0,
+        "minTarget": 60.0,
+        "maxTarget": 90.0,
+        "condition": "INCLUDING_TRACE"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 140.0,
+        "minTarget": 110.0,
+        "maxTarget": 170.0,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "minTarget": 106.0,
+        "maxTarget": 134.0,
+        "condition": "BREAKPOINTS"
+      }
+    ],
+    "notes": [
+      "Primary source: Prydwen Aventurine guide, checked 2026-12-03.",
+      "Prydwen main-stat order: Body DEF% = CRIT DMG; Feet SPD >= DEF%; Sphere DEF% = Imaginary DMG; Rope DEF%. The JSON stores the first-listed/default option in each slot.",
+      "Prydwen substat priority: DEF% (aim for 4000) >= SPD > CRIT DMG > CRIT Rate > Effect RES.",
+      "Build DEF to approximately 4000 first. After reaching 4000 DEF, prioritize CRIT DMG and CRIT Rate while maintaining an appropriate team-specific Speed breakpoint.",
+      "Broken Keel requires at least 30% Effect RES. Inert Salsotto is a specialist damage-focused planar option.",
+      "Prydwen specialist Light Cone options: Trend of the Universal Market and Landau's Choice."
+    ]
+  }
+}

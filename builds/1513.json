@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1513",
+  "name": "Aventurine • Waveflair",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "129",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "108",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "130",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "325",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "315",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "HP_PERCENT",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23064",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21065",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23057",
+        "priority": 3
+      },
+      {
+        "lightConeId": "23058",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21064",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "SPD",
+        "target": 160.0,
+        "minTarget": 160.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 95.0,
+        "minTarget": 90.0,
+        "maxTarget": 100.0,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 140.0,
+        "minTarget": 120.0,
+        "maxTarget": 160.0,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "HP",
+        "target": 3000.0,
+        "condition": "REFERENCE"
+      },
+      {
+        "stat": "ATK",
+        "target": 1400.0,
+        "condition": "REFERENCE"
+      },
+      {
+        "stat": "DEF",
+        "target": 1200.0,
+        "condition": "REFERENCE"
+      }
+    ],
+    "notes": [
+      "Primary build source: Prydwen-derived Aventurine • Waveflair build ranking, checked 2026-12-03. The build page reports the rankings and stat priorities as Prydwen's, rephrased.",
+      "Main stats: CRIT Rate body, SPD feet, any Planar Sphere main stat, Energy Regeneration Rate Link Rope. HP% is used as the stored default for the unrestricted sphere slot; it is not an exclusive recommendation.",
+      "Substat priority: SPD > CRIT Rate > CRIT DMG.",
+      "Recommended SPD breakpoint: 160+ before combat; the source also lists 170+ as an additional target.",
+      "Reference endgame stats from the Waveflair guide: HP 3000+, ATK 1400+, DEF 1200+, SPD 160+, CRIT Rate 90–100%, CRIT DMG 120–160%+.",
+      "Relic priority: Ever-Glorious Magical Girl; Genius of Brilliant Stars and Diviner of Distant Reach are alternatives.",
+      "Planar priority: Punklorde Stage Zero, followed by Duran, Dynasty of Running Wolves.",
+      "Light Cone priority follows the Prydwen-derived ranking: Summer Rides the Surf, Today's Good Luck, Welcome to the Cosmic City, Until the Flowers Bloom Again, A Little Getaway, Mushy Shroomy's Adventures. Only Light Cones present in the supplied Light Cone database are included here; A Little Getaway is omitted because it is not in that database.",
+      "Database compatibility warning: character ID 1513 and Light Cone ID 23064 are verified against external game-data references but are not present in the currently supplied characters/light_cones JSON files. Add those entries to your game data before expecting the app to resolve the character and signature Light Cone."
+    ]
+  }
+}

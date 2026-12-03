@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1315",
+  "name": "Boothill",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "119",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "111",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "307",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "316",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "mainStats": {
+      "BODY": "DEF_PERCENT",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "DEF_PERCENT",
+      "LINK_ROPE": "BREAK_EFFECT"
+    },
+    "substatPriority": [
+      "SPD",
+      "BREAK_EFFECT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23027",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21047",
+        "priority": 2
+      },
+      {
+        "lightConeId": "20014",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21024",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21010",
+        "priority": 5
+      },
+      {
+        "lightConeId": "24001",
+        "priority": 6
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3050.0,
+        "minTarget": 2900.0,
+        "maxTarget": 3200.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "BREAK_EFFECT",
+        "target": 300.0,
+        "minTarget": 260.0,
+        "maxTarget": 340.0,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "SPD",
+        "target": 160.0,
+        "minTarget": 145.0,
+        "maxTarget": 200.0,
+        "condition": "BREAKPOINTS"
+      }
+    ],
+    "notes": [
+      "Primary source: Prydwen Boothill guide, checked 2026-12-03.",
+      "Prydwen main stats: Body anything; Feet SPD; Planar Sphere anything; Link Rope Break Effect. DEF% is selected as the stored default for Body and Sphere because Prydwen notes defensive main stats are viable and Boothill does not scale his Break damage from CRIT or ATK.",
+      "Prydwen substat priority: SPD until breakpoint OR if no other useful rolls >= Break Effect. These are Boothill's two meaningful offensive relic substats.",
+      "Iron Cavalry Against the Scourge is the best 4-piece set. Thief of Shooting Meteor is a decent 4-piece alternative. Eagle of Twilight Line is a specialist set that can outperform the others in the right setup.",
+      "Talia: Kingdom of Banditry is the preferred Planar set and reaches its stronger effect at 145 SPD. Forge of the Kalpagni Lantern is a good alternative against Fire-weak enemies.",
+      "Shadowed By Night is the best listed 4-star option. Adversarial and River Flows in Spring are conditional alternatives; Cruising in the Stellar Sea is a consistent option if available.",
+      "Endgame references: HP 2900-3200, Break Effect 260-340%, SPD 145/160/200."
+    ]
+  }
+}
