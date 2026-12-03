@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1414",
+  "name": "Dan Heng • Permansor Terrae",
+  "role": "SUSTAIN",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "128",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "128",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "125",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "121",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 6
+      },
+      {
+        "setId": "116",
+        "pieces": 2,
+        "priority": 7
+      },
+      {
+        "setId": "120",
+        "pieces": 2,
+        "priority": 8
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "326",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 5
+      }
+    ],
+    "mainStats": {
+      "BODY": "ATK_PERCENT",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "ATK_PERCENT",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "ATK_PERCENT",
+      "ATK",
+      "EFFECT_RES"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23051",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21053",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23044",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21002",
+        "priority": 4
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3000.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "DEF",
+        "target": 1300.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "ATK",
+        "target": 3500.0,
+        "minTarget": 3000.0,
+        "maxTarget": 4000.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "condition": "ENDGAME"
+      }
+    ],
+    "notes": [
+      "Prydwen recommends Self-Enshrouded Recluse (4-piece) as the dedicated shielder set. Its 2-piece bonus can be mixed with other 2-piece bonuses if better substats/main stats are available.",
+      "Prydwen lists Warrior Goddess of Sun and Thunder (4-piece) as a specialist alternative only when using Dan Heng • Permansor Terrae's signature Light Cone, which provides healing on Ultimate.",
+      "Prydwen lists Sacerdos' Relived Ordeal (4-piece) as a specialist option specifically with Phainon; the two buffs can be stacked quickly at the start of battle.",
+      "Prydwen ranks Lushaka, the Sunken Seas first; City of Converging Stars second; Penacony, Land of the Dreams third; Broken Keel and Fleet of the Ageless are further alternatives.",
+      "Prydwen's main-stat order: ATK%; SPD >= ATK%; ATK%; Energy Regeneration Rate. The profile selects SPD and Energy Regeneration Rate in the flexible slots.",
+      "Prydwen substat priority: SPD (until desired breakpoint) > ATK% > ATK > Effect RES.",
+      "Prydwen endgame targets: 3000+ HP, 1300+ DEF, 3000-4000+ ATK, and 134+ / 160 SPD. Match or slightly exceed the team's SPD where practical."
+    ]
+  }
+}

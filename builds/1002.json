@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1002",
+  "name": "Dan Heng",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "117",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "117",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "110",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "116",
+        "pieces": 2,
+        "priority": 6
+      },
+      {
+        "setId": "120",
+        "pieces": 2,
+        "priority": 7
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "309",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "311",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "301",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "WIND_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23001",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21010",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21003",
+        "priority": 3
+      },
+      {
+        "lightConeId": "24001",
+        "priority": 4
+      },
+      {
+        "lightConeId": "23012",
+        "priority": 5
+      },
+      {
+        "lightConeId": "21031",
+        "priority": 6
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 2800.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "DEF",
+        "target": 800.0,
+        "minTarget": 800.0,
+        "maxTarget": 900.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "ATK",
+        "target": 2300.0,
+        "minTarget": 2100.0,
+        "maxTarget": 2500.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 70.0,
+        "minTarget": 65.0,
+        "maxTarget": 75.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 140.0,
+        "minTarget": 130.0,
+        "maxTarget": 150.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "condition": "ENDGAME"
+      }
+    ],
+    "notes": [
+      "Prydwen ranks Pioneer Diver of Dead Waters (4-piece, with 3 debuffs and full uptime) first; Scholar Lost in Erudition (4-piece) is the next listed option.",
+      "Prydwen's main-stat order: CRIT Rate >= CRIT DMG; SPD >= ATK%; Wind DMG >= ATK%; ATK%. The profile selects the first listed option in each slot.",
+      "Prydwen substat priority is SPD = CRIT Rate = CRIT DMG > ATK%; aim for roughly a 1:2 CRIT Rate to CRIT DMG ratio.",
+      "Prydwen lists SPD breakpoints including 134, 143 and 160; the exact target depends on the team and action-advance setup.",
+      "Prydwen endgame targets: 2800-3000+ HP, 800-900+ DEF, 2100-2500+ ATK, 65-75%+ CRIT Rate, 130-150%+ CRIT DMG."
+    ]
+  }
+}
