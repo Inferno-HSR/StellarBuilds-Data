@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1103",
+  "name": "Serval",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "117",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "109",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "311",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "301",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "309",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "LIGHTNING_DMG",
+      "ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23000",
+        "priority": 1
+      },
+      {
+        "lightConeId": "24004",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21020",
+        "priority": 3
+      },
+      {
+        "lightConeId": "23010",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21034",
+        "priority": 5
+      },
+      {
+        "lightConeId": "21027",
+        "priority": 6
+      },
+      {
+        "lightConeId": "20013",
+        "priority": 7
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 2900,
+        "minTarget": 2800,
+        "maxTarget": 3000,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 800,
+        "minTarget": 800,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ATK",
+        "target": 2400,
+        "minTarget": 2200,
+        "maxTarget": 2600,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 70,
+        "minTarget": 65,
+        "maxTarget": 75,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 140,
+        "minTarget": 130,
+        "maxTarget": 150,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134,
+        "minTarget": 134,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Prydwen's current Serval build is a conventional CRIT-focused damage build despite her Shock DoT; CRIT stats are prioritized over stacking ATK alone.",
+      "Pioneer Diver of Dead Waters is ranked first but assumes 3 debuffs for full uptime; Band of Sizzling Thunder and Scholar Lost in Erudition are alternatives.",
+      "For a The Herta stack-generator role, Prydwen lists Eagle of Twilight Line and Passkey as specialist options; this is a different role from her personal-damage build.",
+      "Prydwen recommends at least E4 for more comfortable endgame use."
+    ]
+  }
+}

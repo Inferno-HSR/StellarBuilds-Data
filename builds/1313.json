@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1313",
+  "name": "Sunday",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "121",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "114",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "308",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_DAMAGE",
+      "FEET": "SPD",
+      "SPHERE": "HP_PERCENT",
+      "ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_DAMAGE",
+      "EFFECT_RES",
+      "HP_PERCENT",
+      "DEF_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23034",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23003",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21025",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21018",
+        "priority": 4
+      },
+      {
+        "lightConeId": "20012",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "SPD",
+        "target": 134,
+        "minTarget": 134,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 200,
+        "minTarget": 180,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ENERGY_REGEN",
+        "target": 119.44,
+        "minTarget": 119.44,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "HP",
+        "target": 4250,
+        "minTarget": 4000,
+        "maxTarget": 4500,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 1100,
+        "minTarget": 1000,
+        "maxTarget": 1200,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Prydwen's primary recommendation is 4-piece Sacerdos' Relived Ordeal for the common -1 Speed build. Messenger Traversing Hackerspace is an alternative, especially for hyperspeed setups.",
+      "For the -1 Speed setup, keep Sunday 1 SPD slower than the main DPS (often around 134 SPD if the carry is 135). Hyperspeed builds aim for 160+ SPD.",
+      "Lushaka is a strong general planar set for an ATK-scaling carry placed first in the team. Sprightly Vonwacq is for hyperspeed openers; Penacony supports Imaginary carries; Broken Keel is an alternative if 30% Effect RES is reached.",
+      "A Grounded Ascent is Sunday's best Light Cone by a substantial margin. But the Battle Isn't Over and Past and Future are alternatives; Dance! Dance! Dance! is more appropriate for carefully tuned hyperspeed builds.",
+      "Aim for 180–220%+ CRIT DMG, 119.44–124.44% Energy Regeneration, 4000–4500+ HP, and 1000–1200+ DEF."
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1112",
+  "name": "Topaz & Numby",
+  "role": "SUB_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "115",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "117",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "115",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "117",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "120",
+        "pieces": 2,
+        "priority": 6
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "315",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "318",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "314",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "FIRE_DMG",
+      "ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23016",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21010",
+        "priority": 2
+      },
+      {
+        "lightConeId": "24001",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21003",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21037",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 2900,
+        "minTarget": 2800,
+        "maxTarget": 3000,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 850,
+        "minTarget": 800,
+        "maxTarget": 900,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ATK",
+        "target": 2450,
+        "minTarget": 2100,
+        "maxTarget": 2800,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 85,
+        "minTarget": 80,
+        "maxTarget": 90,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 160,
+        "minTarget": 150,
+        "maxTarget": 170,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134,
+        "minTarget": 134,
+        "maxTarget": 143,
+        "condition": "BREAKPOINTS"
+      }
+    ],
+    "notes": [
+      "Primary source: Prydwen Topaz & Numby guide, checked 2026-12-03; guide page reports last updated May 31, 2026. https://www.prydwen.gg/star-rail/characters/topaz",
+      "Prydwen Light Cone order: Worrisome, Blissful S1 > Swordplay S5 > Cruising in the Stellar Sea S5 > Only Silence Remains S5 > Final Victor S5. Swordplay assumes it can maintain all 5 stacks; frequent target switching reduces its value. Only Silence Remains assumes no more than 2 enemies are present.",
+      "Prydwen relic order: The Ashblazing Grand Duke (4-piece) > Pioneer Diver of Dead Waters (4-piece, requires 3 debuffs) > Grand Duke + flex 2-piece combinations. Prydwen's usage data also shows Eagle of Twilight Line as a popular alternative, but the main ranking is retained.",
+      "Prydwen planar order: Duran, Dynasty of Running Wolves > The Wondrous BananAmusement Park > Izumo Gensei and Takama Divine Realm > Inert Salsotto. Duran is especially effective in follow-up teams, where Numby and allies build its stacks.",
+      "Main stats: CRIT Rate >= CRIT DMG body; SPD > ATK% feet; Fire DMG > ATK% sphere; ATK% rope. The profile stores CRIT Rate / SPD / Fire DMG / ATK% as the default.",
+      "Substats: SPD > CRIT Rate = CRIT DMG > ATK%. Aim for approximately a 1:2 CRIT Rate to CRIT DMG ratio. Topaz's Ultimate and signature Light Cone provide additional CRIT DMG not fully represented on the character sheet.",
+      "Prydwen endgame references: 2,800–3,000+ HP; 800–900+ DEF; 2,100–2,800+ ATK; 80–90%+ CRIT Rate; 150–170%+ CRIT DMG; 134/143+ SPD, with 134 recommended.",
+      "Topaz is primarily a follow-up attack enabler and sub-DPS. Her Proof of Debt debuff increases follow-up damage taken by the marked enemy; she performs best alongside other follow-up attackers such as Dr. Ratio or Feixiao."
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1401",
+  "name": "The Herta",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "104",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "122",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "314",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "309",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "311",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "313",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "ATK_PERCENT",
+      "SPHERE": "ICE_DMG",
+      "ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23037",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21034",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23000",
+        "priority": 3
+      },
+      {
+        "lightConeId": "23010",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21020",
+        "priority": 5
+      },
+      {
+        "lightConeId": "24004",
+        "priority": 6
+      },
+      {
+        "lightConeId": "21027",
+        "priority": 7
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "ATK",
+        "target": 2700,
+        "minTarget": 2500,
+        "maxTarget": 2900,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "HP",
+        "target": 2800,
+        "minTarget": 2800,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 850,
+        "minTarget": 850,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 95,
+        "minTarget": 90,
+        "maxTarget": 100,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 110,
+        "minTarget": 100,
+        "maxTarget": 120,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134,
+        "minTarget": 134,
+        "condition": "BREAKPOINTS"
+      }
+    ],
+    "notes": [
+      "Prydwen ranks Into the Unreachable Veil first, Today Is Another Peaceful Day S5 second, Night on the Milky Way third, Before Dawn fourth, Geniuses' Repose fifth, Eternal Calculus sixth, Today Is Another Peaceful Day S1 seventh, and The Seriousness of Breakfast eighth.",
+      "Scholar Lost in Erudition is the best relic set by a significant margin. Hunter of Glacial Forest is the next-best 4-piece option. Scholar plus a compatible 2-piece ATK or damage set is a flexible fallback.",
+      "Izumo Gensei and Takama Divine Realm is the preferred planar set because The Herta is normally paired with another Erudition character. Rutilant Arena and Glamoth are competitive alternatives; Sigonia is especially suited to Pure Fiction after ramping its stacks.",
+      "Main stats follow Prydwen: CRIT Rate over CRIT DMG body, ATK% or SPD feet, Ice DMG over ATK% sphere, and ATK% at least as good as Energy Regeneration Rate rope. The JSON stores CRIT Rate / ATK% / Ice DMG / ATK%.",
+      "Target 90–100% CRIT Rate, 100–120%+ CRIT DMG, 2,500–2,900+ ATK, 2,800+ HP, and 850+ DEF. Speed is team- and mode-dependent: base SPD with action advance, 134 as a generic breakpoint, or 160 for a higher breakpoint.",
+      "Jade grants The Herta 30 SPD and should be included when evaluating her effective Speed breakpoint. The Poet of Mourning Collapse setup is a niche low-Speed build and requires deliberately avoiding Speed rolls/traces; it is not the default recommendation.",
+      "Prydwen's Light Cone and relic calculations are based on fighting 3 targets, so rankings can shift in single-target encounters."
+    ]
+  }
+}

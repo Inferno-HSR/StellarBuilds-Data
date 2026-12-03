@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1202",
+  "name": "Tingyun",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "121",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "114",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 5
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "308",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 5
+      }
+    ],
+    "mainStats": {
+      "BODY": "ATK_PERCENT",
+      "FEET": "SPD",
+      "SPHERE": "ATK_PERCENT",
+      "ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "ATK_PERCENT",
+      "HP_PERCENT",
+      "DEF_PERCENT",
+      "EFFECT_RES"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23034",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21018",
+        "priority": 2
+      },
+      {
+        "lightConeId": "20012",
+        "priority": 3
+      },
+      {
+        "lightConeId": "23003",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21011",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3250,
+        "minTarget": 3000,
+        "maxTarget": 3500,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 1000,
+        "minTarget": 900,
+        "maxTarget": 1100,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ATK",
+        "target": 2500,
+        "minTarget": 2400,
+        "maxTarget": 2600,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 143,
+        "minTarget": 134,
+        "maxTarget": 160,
+        "condition": "BREAKPOINTS"
+      },
+      {
+        "stat": "ENERGY_REGEN",
+        "target": 119.44,
+        "minTarget": 119.44,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "EFFECT_RES",
+        "target": 30,
+        "minTarget": 30,
+        "condition": "BROKEN_KEEL_PERCENT"
+      }
+    ],
+    "notes": [
+      "Primary source: Prydwen Tingyun guide, checked 2026-12-03; guide page reports last updated May 31, 2026. https://www.prydwen.gg/star-rail/characters/tingyun",
+      "Prydwen Light Cone order: A Grounded Ascent S1 > Dance! Dance! Dance! S5 > Meshing Cogs S5 > But the Battle Isn't Over S1. Planetary Rendezvous is a specialist option for teams where the main damage dealer shares Tingyun's Lightning element.",
+      "Prydwen relic order: Sacerdos' Relived Ordeal (4-piece) > Messenger Traversing Hackerspace (4-piece) > Messenger + flex 2-piece combinations > Musketeer of Wild Wheat (4-piece). Eagle of Twilight Line is a specialist option for high-frequency Ultimate rotations.",
+      "Prydwen planar order: Sprightly Vonwacq > Fleet of the Ageless > Broken Keel > Penacony, Land of the Dreams > Lushaka, the Sunken Seas. Broken Keel requires 30% Effect RES.",
+      "Main stats: ATK% or HP% body; SPD feet; ATK% or HP% sphere; Energy Regeneration Rate rope. The profile stores ATK% / SPD / ATK% / Energy Regeneration Rate as the default.",
+      "Substats: SPD = ATK% > HP = DEF > Effect RES. Prioritize SPD to the team's desired breakpoint, then enough ATK to reach Tingyun's Benediction buff cap; defensive stats improve survivability.",
+      "Prydwen endgame references: 3,000–3,500+ HP; 900–1,100+ DEF; 2,400–2,600+ ATK; 134/143/160+ SPD, with 143 recommended; 19.44%+ Energy Regeneration Rate.",
+      "Tingyun's Skill ATK buff is capped by 25% of her own ATK, so ATK investment matters until that cap is reached. Her Ultimate restores 50 Energy and buffs one ally's DMG."
+    ]
+  }
+}

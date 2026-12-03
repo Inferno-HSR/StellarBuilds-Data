@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1206",
+  "name": "Sushang",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "105",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "111",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "111",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "307",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "311",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "301",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "PHYSICAL_DMG",
+      "ROPE": "BREAK_EFFECT"
+    },
+    "substatPriority": [
+      "SPD",
+      "BREAK_EFFECT",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23027",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21010",
+        "priority": 2
+      },
+      {
+        "lightConeId": "24001",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21003",
+        "priority": 4
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3000,
+        "minTarget": 3000,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 900,
+        "minTarget": 800,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ATK",
+        "target": 2300,
+        "minTarget": 1900,
+        "maxTarget": 2700,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 65,
+        "minTarget": 60,
+        "maxTarget": 70,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 130,
+        "minTarget": 120,
+        "maxTarget": 140,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134,
+        "minTarget": 134,
+        "condition": "BREAKPOINTS"
+      },
+      {
+        "stat": "BREAK_EFFECT",
+        "target": 80,
+        "minTarget": 0,
+        "maxTarget": 120,
+        "condition": "PRE_COMBAT_PERCENT"
+      }
+    ],
+    "notes": [
+      "Prydwen's current ranking places Sailing Towards a Second Life first, followed by Swordplay, Cruising in the Stellar Sea, and Only Silence Remains. Swordplay assumes high stack uptime; target swapping can reduce its value.",
+      "Champion of Streetwise Boxing is the top 4-piece relic set. Thief of Shooting Meteor is a close alternative for Break-focused play. A 2+2 mix using Thief with Musketeer, Watchmaker, Prisoner, or Wind-Soaring Valorous is a practical fallback when substats are better.",
+      "Talia: Kingdom of Banditry is the preferred planar set for a Break-oriented build; Glamoth is competitive around 135 SPD, while Space Sealing Station is a general ATK option.",
+      "Main stats follow Prydwen's listed preferences: CRIT Rate or CRIT DMG body, SPD or ATK% feet, Physical DMG or ATK% sphere, and Break Effect over ATK% rope. The JSON stores one default per slot.",
+      "Sushang's value rises substantially against Weakness-Broken enemies. Her Talent grants Speed while a broken enemy is present, and her A6 advances her after Basic ATK or Skill when a broken enemy remains.",
+      "Treat 134 SPD as a useful general breakpoint, with 143/160 as higher options. Build Break Effect only when intentionally leaning into Break; do not sacrifice core CRIT and ATK investment indiscriminately.",
+      "Prydwen endgame references: 3,000+ HP, 800–1,000+ DEF, 1,900–2,700+ ATK, 60–70%+ CRIT Rate, 120–140%+ CRIT DMG, and 0–120%+ Break Effect depending on build."
+    ]
+  }
+}

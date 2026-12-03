@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1321",
+  "name": "The Dahlia",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "119",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "111",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "316",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "307",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "mainStats": {
+      "BODY": "HP_PERCENT",
+      "FEET": "SPD",
+      "SPHERE": "HP_PERCENT",
+      "ROPE": "BREAK_EFFECT"
+    },
+    "substatPriority": [
+      "SPD",
+      "BREAK_EFFECT",
+      "HP_PERCENT",
+      "DEF_PERCENT",
+      "EFFECT_RES"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23050",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23035",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23043",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21015",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21061",
+        "priority": 5
+      },
+      {
+        "lightConeId": "22000",
+        "priority": 6
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "SPD",
+        "target": 160,
+        "minTarget": 160,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "BREAK_EFFECT",
+        "target": 225,
+        "minTarget": 200,
+        "maxTarget": 250,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "HP",
+        "target": 4500,
+        "minTarget": 4000,
+        "maxTarget": 5000,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 1100,
+        "minTarget": 1100,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "EFFECT_HIT_RATE",
+        "target": 67,
+        "minTarget": 67,
+        "condition": "CONDITIONAL_LIGHT_CONE"
+      }
+    ],
+    "notes": [
+      "Prydwen ranks Never Forget Her Flame first, Long Road Leads Home second, Lies Dance on the Breeze third, Resolution Shines As Pearls of Sweat fourth, Holiday Thermae Escapade fifth, and Before the Tutorial Mission Starts sixth.",
+      "The 4-piece Iron Cavalry Against the Scourge set is her best general option because The Dahlia deals meaningful Super Break damage herself. Thief of Shooting Meteor is an alternative for its Break Effect and conditional Energy generation; Eagle of Twilight Line is a specialist rotation option.",
+      "Forge of the Kalpagni Lantern is the leading planar option: The Dahlia can implant Fire Weakness to activate its Break Effect bonus. Talia is an alternative at 145+ SPD; Lushaka is a fallback for ATK-scaling Break carries.",
+      "Main stats follow Prydwen: HP% or Effect Hit Rate body, SPD feet, HP% or DEF% sphere, and Break Effect or Energy Regeneration Rate rope. HP% / SPD / HP% / Break Effect are the stored defaults.",
+      "Aim for 200–250%+ Break Effect, with 250% enabling the full Iron Cavalry DEF-ignoring effect. Reach 160+ SPD. Around 67% Effect Hit Rate is only needed when using an Effect Hit Rate-dependent Light Cone such as Resolution at S5 or Long Road Leads Home.",
+      "Prydwen survivability references are 4,000–5,000+ HP and 1,100+ DEF. Energy Regeneration Rate rope is a valid alternative when it improves Ultimate/Weakness-implant consistency.",
+      "The Dahlia is a Break-team support, not a conventional CRIT support. Her Zone improves allies' Weakness Break Efficiency and converts Toughness reduction into Super Break damage."
+    ]
+  }
+}

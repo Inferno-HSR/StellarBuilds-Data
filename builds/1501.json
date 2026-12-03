@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1501",
+  "name": "Sparxie",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "129",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "122",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "127",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "126",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "324",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "314",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "ATK_PERCENT",
+      "SPHERE": "ATK_PERCENT",
+      "ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "ATK_PERCENT",
+      "CRIT_RATE",
+      "CRIT_DAMAGE"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23053",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21065",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21064",
+        "priority": 3
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "ATK",
+        "target": 3600,
+        "minTarget": 3600,
+        "condition": "IN_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 100,
+        "minTarget": 95,
+        "condition": "IN_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 160,
+        "minTarget": 140,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Prydwen's current Sparxie guide ranks Ever-Glorious Magical Girl as her best 4-piece relic set, with Scholar Lost in Erudition plus a 2-piece flex combination as the alternative.",
+      "Tengoku@Livestream is the dedicated planar set for her Skill Point-intensive damage loop. Izumo Gensei and Takama Divine Realm is a secondary option when paired with another Elation character.",
+      "ATK% feet, ATK% sphere, and Energy Regeneration rope are the recommended main stats in the current Prydwen guide; ATK rope can be used if the team has not reached the 3600 ATK conversion target.",
+      "Reach 3600 ATK after team buffs and 100% CRIT Rate in combat. Aim for 140–180%+ pre-combat CRIT DMG; base Speed is normally sufficient in her standard Sparkle-supported team.",
+      "Dazzled by a Flowery World is her signature. Today's Good Luck and Mushy Shroomy's Adventures are the listed alternatives."
+    ]
+  }
+}
