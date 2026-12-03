@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1507",
+  "name": "Mortenax Blade",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "132",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "113",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "308",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "319",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "HP_PERCENT",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "SPD",
+      "HP_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23059",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23043",
+        "priority": 2
+      },
+      {
+        "lightConeId": "22000",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21015",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21061",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "SPD",
+        "target": 160.0,
+        "minTarget": 134.0,
+        "maxTarget": 170.0,
+        "condition": "BREAKPOINTS"
+      },
+      {
+        "stat": "HP",
+        "target": 6000.0,
+        "minTarget": 6000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 100.0,
+        "condition": "IN_COMBAT_PERCENT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 130.0,
+        "minTarget": 130.0,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "EFFECT_HIT_RATE",
+        "target": 0.0,
+        "maxTarget": 67.0,
+        "condition": "LIGHT_CONE_DEPENDENT_PERCENT"
+      }
+    ],
+    "notes": [
+      "Primary source: Prydwen Mortenax Blade guide, last updated July 15, 2026.",
+      "Prydwen main stats: Body CRIT Rate > Effect Hit Rate; Feet SPD; Sphere HP% > Fire DMG; Rope Energy Regeneration Rate > HP%. The JSON stores the first-listed option.",
+      "Prydwen substat priority: CRIT Rate = CRIT DMG > SPD > HP%.",
+      "Prydwen endgame references: 0% or 40-67% Effect Hit Rate depending on Light Cone; 134/160/170 SPD; 6000+ HP; 100% in-combat CRIT Rate; 130%+ CRIT DMG.",
+      "For pure support Light Cone setups, SPD may be preferred over HP and CRIT stats.",
+      "Divine-Querying Master Smith is the general best 4-piece set. Eagle of Twilight Line is a speed/action-value min-max option. Longevous Disciple is a pure-DPS fallback.",
+      "Sprightly Vonwacq helps Mortenax act first and set up his Zone. Bone Collection's Serene Demesne is the damage option; Lushaka is a support alternative.",
+      "Lies Dance on the Breeze requires 170 SPD and 40% Effect Hit Rate. Resolution Shines As Pearls of Sweat requires at least 67% Effect Hit Rate for reliable application.",
+      "Database warning: Divine-Querying Master Smith (setId 132) is absent from the currently uploaded relic_sets JSON. Its ID is externally verified; add the set to your game data before relying on its in-app resolution."
+    ]
+  }
+}

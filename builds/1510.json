@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1510",
+  "name": "Himeko • Nova",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "131",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "126",
+        "pieces": 4,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "327",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "318",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "309",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "ATK_PERCENT",
+      "PLANAR_SPHERE": "ATK_PERCENT",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT",
+      "SPD"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23060",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23037",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23000",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21034",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21040",
+        "priority": 5
+      },
+      {
+        "lightConeId": "21027",
+        "priority": 6
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "ATK",
+        "target": 3750.0,
+        "minTarget": 3500.0,
+        "maxTarget": 4000.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 100.0,
+        "condition": "IN_COMBAT_PERCENT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 100.0,
+        "minTarget": 100.0,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "SPD",
+        "target": 98.0,
+        "minTarget": 98.0,
+        "maxTarget": 134.0,
+        "condition": "BASE_OR_134_BREAKPOINT"
+      }
+    ],
+    "notes": [
+      "Primary source: Prydwen Himeko Nova guide, last updated July 24, 2026.",
+      "Prydwen main stats: Body CRIT Rate > CRIT DMG; Feet ATK% > SPD; Sphere ATK% >= Fire DMG; Rope ATK%. The JSON stores the first-listed option.",
+      "Prydwen substat priority: CRIT Rate = CRIT DMG > ATK% > SPD.",
+      "Prydwen endgame references: ATK 3500-4000+; 100% in-combat CRIT Rate; 100%+ CRIT DMG; base SPD or 134+ (base SPD is much more recommended).",
+      "As Navigator Isee Sees It is best-in-slot. Scholar Lost in Erudition is passable but not optimal because frequent Assist Skill use wastes its limited Skill DMG buff. Wavestrider Captain is a strong alternative with teammates who target her frequently, such as Sunday, Sparkle, or Cerydra.",
+      "Fallen Star Anchorage is the preferred planar set and requires another Trailblaze Companion in the team. BananAmusement Park requires Dan Heng • Permansor Terrae. Rutilant Arena is a viable but less ideal alternative.",
+      "The signature A Star That Lights the Night is best-in-slot. Into the Unreachable Veil and Night on the Milky Way are the next listed options. Night on the Milky Way performs best in multi-target Pure Fiction scenarios.",
+      "Database warning: Himeko • Nova (characterId 1510), Fallen Star Anchorage (setId 327), and A Star That Lights the Night (lightConeId 23060) are not present in the currently uploaded game-data JSON files. Their IDs were externally verified. Add them to your game data before relying on in-app resolution."
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1505",
+  "name": "Evanescia",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "129",
+        "pieces": 4,
+        "priority": 1
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "325",
+        "pieces": 2,
+        "priority": 1
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_DAMAGE",
+      "FEET": "HP_PERCENT",
+      "PLANAR_SPHERE": "HP_PERCENT",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "CRIT_RATE",
+      "CRIT_DAMAGE"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23058",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21065",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23053",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21064",
+        "priority": 4
+      },
+      {
+        "lightConeId": "22007",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "CRIT_RATE",
+        "target": 100.0,
+        "condition": "IN_COMBAT_PERCENT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 220.0,
+        "minTarget": 220.0,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "SPD",
+        "target": 104.0,
+        "minTarget": 104.0,
+        "maxTarget": 134.0,
+        "condition": "BASE_OR_134_BREAKPOINT"
+      }
+    ],
+    "notes": [
+      "Primary source: Prydwen Evanescia guide, last updated June 24, 2026.",
+      "Prydwen main stats: Body CRIT DMG; Feet any; Sphere any; Rope Energy Regeneration Rate. HP% is used as the stored default for the unrestricted Feet and Sphere slots because Prydwen notes defensive main stats can be preferred over ATK% or Physical DMG.",
+      "Prydwen substat priority: CRIT Rate until 100% in combat > CRIT DMG.",
+      "Prydwen endgame references: base SPD or 134 SPD; 100% in-combat CRIT Rate; 220%+ CRIT DMG.",
+      "ATK% and Physical DMG main stats offer only small gains because most of Evanescia's damage profile is Elation DMG. HP%/DEF% can be preferred, or select pieces with stronger CRIT substats.",
+      "Ever-Glorious Magical Girl is her best-in-slot 4-piece set. Punklorde Stage Zero is the best planar set and requires reaching 80% Elation.",
+      "Today's Good Luck S5 is the strongest listed non-signature option. Dazzled by a Flowery World is a conditional alternative and does not trigger the teamwide Elation buff.",
+      "Do not overbuild SPD automatically: Prydwen notes that too many turns can cause Certified Bangers to expire; base SPD is perfectly viable."
+    ]
+  }
+}
