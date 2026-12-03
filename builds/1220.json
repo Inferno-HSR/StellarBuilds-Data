@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1220",
+  "name": "Feixiao",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "120",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "115",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "115",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "117",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "122",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 6
+      },
+      {
+        "setId": "116",
+        "pieces": 2,
+        "priority": 7
+      },
+      {
+        "setId": "110",
+        "pieces": 2,
+        "priority": 8
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "315",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "314",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "ATK_PERCENT",
+      "PLANAR_SPHERE": "WIND_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23031",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23020",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23016",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21010",
+        "priority": 4
+      },
+      {
+        "lightConeId": "24001",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 2800.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "DEF",
+        "target": 900.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "ATK",
+        "target": 3000.0,
+        "minTarget": 2700.0,
+        "maxTarget": 3300.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 90.0,
+        "minTarget": 85.0,
+        "maxTarget": 95.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 144.0,
+        "minTarget": 134.0,
+        "maxTarget": 154.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "condition": "ENDGAME"
+      }
+    ],
+    "notes": [
+      "Prydwen ranks The Wind-Soaring Valorous (4-piece) first; Ashblazing Grand Duke (4-piece) is a very close second. If using 2-piece mixes, Prydwen lists Ashblazing Grand Duke, Pioneer Diver, Scholar Lost in Erudition, Musketeer, Prisoner, Wind-Soaring Valorous and Eagle as possible pieces.",
+      "Prydwen ranks Duran, Dynasty of Running Wolves first; Izumo is an alternative when another Hunt character is on the team, and Inert Salsotto is another close alternative.",
+      "Prydwen main-stat order: CRIT Rate >= CRIT DMG; ATK% = SPD; Wind DMG > ATK%; ATK%. The profile selects CRIT Rate, ATK%, Wind DMG and ATK%.",
+      "Prydwen substat priority: SPD (until desired breakpoint) = CRIT Rate = CRIT DMG > ATK%. CRIT Rate is especially valuable; close to 90-100% before combat is a reasonable aim.",
+      "Prydwen endgame targets: 2800+ HP, 900+ DEF, 2700-3300+ ATK, 85-95% CRIT Rate, 134-154% CRIT DMG; 112+ SPD for ATK-focused teams relying on allies for Flying Aureus, or 134+ SPD for the Memory of Chaos cycle breakpoint."
+    ]
+  }
+}

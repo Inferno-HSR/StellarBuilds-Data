@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1208",
+  "name": "Fu Xuan",
+  "role": "SUSTAIN",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "125",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "113",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "106",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "121",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "113",
+        "pieces": 4,
+        "priority": 6
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "HP_PERCENT",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "HP_PERCENT",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "HP_PERCENT",
+      "DEF_PERCENT",
+      "EFFECT_RES"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23011",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23005",
+        "priority": 2
+      },
+      {
+        "lightConeId": "24002",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21002",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21009",
+        "priority": 5
+      },
+      {
+        "lightConeId": "21016",
+        "priority": 6
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 7250.0,
+        "minTarget": 6500.0,
+        "maxTarget": 8000.0,
+        "condition": "IN_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 1500.0,
+        "minTarget": 1400.0,
+        "maxTarget": 1600.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "ENERGY_REGEN",
+        "target": 19.44,
+        "condition": "ENDGAME"
+      }
+    ],
+    "notes": [
+      "Prydwen ranks Warrior Goddess of Sun and Thunder (4-piece) first. If not using the 4-piece, mix 2-piece bonuses from Longevous Disciple, Guard of Wuthering Snow, Messenger Traversing Hackerspace and Sacerdos' Relived Ordeal.",
+      "Prydwen ranks Broken Keel first (requires at least 30% Effect RES), followed by Fleet of the Ageless for ATK-scaling teams, Penacony for same-element teams, and Lushaka for supporting a single ATK-scaling DPS.",
+      "Prydwen main-stat order: HP% > DEF% body; SPD > HP% feet; HP% > DEF% sphere; Energy Regeneration Rate rope. The profile selects HP%, SPD, HP% and Energy Regeneration Rate.",
+      "Prydwen substat priority: SPD (breakpoint) = HP% >= DEF% > Effect RES. Avoid using more than one DEF% main-stat relic; favor HP% main stats and DEF% substats.",
+      "Prydwen endgame targets: 6500-8000 HP with Matrix of Prescience active, 1400-1600 DEF, 134 / 143 / 160 SPD (134 recommended), and at least 19.44% Energy Regeneration Rate."
+    ]
+  }
+}

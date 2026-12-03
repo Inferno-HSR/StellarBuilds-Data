@@ -111,8 +111,20 @@
       "file": "builds/1213.json",
       "revision": 1
     },
-	"1415": {
+	"1414": {
       "file": "builds/1414.json",
+      "revision": 1
+    },
+	"1208": {
+      "file": "builds/1208.json",
+      "revision": 1
+    },
+	"1220": {
+      "file": "builds/1220.json",
+      "revision": 1
+    },
+	"1305": {
+      "file": "builds/1305.json",
       "revision": 1
     },
   }
