@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1314",
+  "name": "Jade",
+  "role": "SUB_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "124",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "108",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "115",
+        "pieces": 4,
+        "priority": 3
+      },
+      {
+        "setId": "120",
+        "pieces": 4,
+        "priority": 4
+      },
+      {
+        "setId": "122",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "115",
+        "pieces": 2,
+        "priority": 6
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 7
+      },
+      {
+        "setId": "116",
+        "pieces": 2,
+        "priority": 8
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "314",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "313",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "315",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "ATK_PERCENT",
+      "PLANAR_SPHERE": "QUANTUM_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT",
+      "SPD"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23028",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23010",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21034",
+        "priority": 3
+      },
+      {
+        "lightConeId": "23000",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21020",
+        "priority": 5
+      },
+      {
+        "lightConeId": "24004",
+        "priority": 6
+      },
+      {
+        "lightConeId": "21027",
+        "priority": 7
+      },
+      {
+        "lightConeId": "21006",
+        "priority": 8
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "ATK",
+        "target": 3000.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 80.0,
+        "minTarget": 70.0,
+        "maxTarget": 90.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 160.0,
+        "minTarget": 140.0,
+        "maxTarget": 180.0,
+        "condition": "PRE_COMBAT"
+      }
+    ],
+    "notes": [
+      "Prydwen's relic calculations are based on fighting 3 targets. Poet of Mourning Collapse (4-piece) ranks first because Jade commonly does not build SPD, making its SPD penalty largely irrelevant. Genius of Brilliant Stars (4-piece) is best against Quantum-weak enemies; Ashblazing Grand Duke (4-piece) is a strong general alternative.",
+      "Wind-Soaring Valorous (4-piece) and Scholar Lost in Erudition + flex are further options. Scholar's 2-piece can be mixed with Duke, Musketeer, Prisoner or Valorous.",
+      "Prydwen planar ranking: Izumo Gensei and Takama Divine Realm first when its condition is active, Sigonia second, Duran third and Inert Salsotto fourth.",
+      "Prydwen main stats: CRIT Rate >= CRIT DMG body; ATK% feet; Quantum DMG sphere; ATK% rope. Substats: CRIT Rate >= CRIT DMG > ATK% > SPD. Aim for roughly a 1:2 CRIT Rate to CRIT DMG ratio.",
+      "Prydwen Light Cone ranking: Yet Hope Is Priceless S1 > Before Dawn S1 > Today Is Another Peaceful Day S5 > Night on the Milky Way S1 > Geniuses' Repose S5 > Eternal Calculus S5 > The Seriousness of Breakfast S5 > The Birth of the Self S5.",
+      "Jade's CRIT DMG stacks from her Talent, so prioritize CRIT Rate and ATK; avoid over-investing in CRIT DMG at the expense of CRIT Rate.",
+      "Stat targets are practical build goals rather than a strict Prydwen stat table; Prydwen's explicit priority is the CRIT / ATK / SPD ordering above."
+    ]
+  }
+}

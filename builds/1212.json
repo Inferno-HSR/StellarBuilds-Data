@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1212",
+  "name": "Jingliu",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "113",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "104",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "108",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "122",
+        "pieces": 2,
+        "priority": 5
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "319",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "309",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_DAMAGE",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "ICE_DMG",
+      "LINK_ROPE": "HP_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "HP_PERCENT",
+      "CRIT_DAMAGE"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23039",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23014",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21058",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21012",
+        "priority": 4
+      },
+      {
+        "lightConeId": "22003",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 8334.0,
+        "condition": "IN_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 50.0,
+        "minTarget": 45.0,
+        "maxTarget": 55.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 220.0,
+        "minTarget": 200.0,
+        "maxTarget": 240.0,
+        "condition": "IN_COMBAT"
+      }
+    ],
+    "notes": [
+      "Prydwen ranks Scholar Lost in Erudition (4-piece) as Jingliu's best relic set. Longevous Disciple, Hunter of Glacial Forest and Genius of Brilliant Stars are alternatives.",
+      "Prydwen ranks Bone Collection's Serene Demesne first for planar ornaments, followed by Rutilant Arena and Inert Salsotto.",
+      "Prydwen main stats: HP% > CRIT DMG body; SPD >= HP% feet; Ice DMG > HP% sphere; HP% rope. This profile chooses CRIT DMG, SPD, Ice DMG and HP%.",
+      "Prydwen substat priority: SPD (until desired breakpoint) > CRIT Rate (until 100% buffed) > HP% > CRIT DMG. Jingliu gains a large amount of CRIT Rate in Spectral Transmigration, so avoid overcapping.",
+      "Important Light Cone condition: Flame of Blood, Blaze My Path S1 is Prydwen's current best option only if Jingliu can reach at least 8334 HP in combat (including buffs). I Shall Be My Own Sword S1 is second; A Trail of Bygone Blood S5 and A Secret Vow S5 follow.",
+      "The top Light Cone, Flame of Blood, Blaze My Path (ID 23039), is in your local database. The target of 8334 HP is specifically its activation condition, not a generic survivability target.",
+      "Jingliu's high HP drain and team HP consumption mean the HP rope and HP-focused build support her newer Light Cone condition while maintaining her damage."
+    ]
+  }
+}

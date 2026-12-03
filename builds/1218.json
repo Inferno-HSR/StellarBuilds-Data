@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1218",
+  "name": "Jiaoqiu",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "116",
+        "pieces": 4,
+        "priority": 3
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "117",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "121",
+        "pieces": 2,
+        "priority": 6
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "308",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "303",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 6
+      }
+    ],
+    "mainStats": {
+      "BODY": "EFFECT_HIT_RATE",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "FIRE_DMG",
+      "LINK_ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "EFFECT_HIT_RATE",
+      "SPD",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23029",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23043",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21008",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21015",
+        "priority": 4
+      },
+      {
+        "lightConeId": "22000",
+        "priority": 5
+      },
+      {
+        "lightConeId": "24003",
+        "priority": 6
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "EFFECT_HIT_RATE",
+        "target": 140.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "SPD",
+        "target": 160.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "ATK",
+        "target": 4000.0,
+        "condition": "IN_COMBAT"
+      },
+      {
+        "stat": "HP",
+        "target": 3000.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "DEF",
+        "target": 900.0,
+        "condition": "ENDGAME"
+      }
+    ],
+    "notes": [
+      "Prydwen's current relic ranking lists Eagle of Twilight Line (4-piece) first, followed by 2-piece SPD combinations. Prisoner in Deep Confinement (4-piece) is a strong DoT-focused alternative when its DEF Shred stacks are maintained.",
+      "Prydwen planar ranking: Sprightly Vonwacq first for its opening action advance and Energy; Fleet of the Ageless and Pan-Cosmic Commercial Enterprise are alternatives. Broken Keel requires at least 30% Effect RES; Penacony and Lushaka are team-specific options.",
+      "Prydwen main stats: Effect Hit Rate body, SPD feet, Fire DMG sphere, Energy Regeneration Rate rope.",
+      "Prydwen substat priority: Effect Hit Rate until 140% > SPD > ATK%. 140% EHR is the key debuff consistency target; build enough SPD to act before the team's damage dealers.",
+      "Prydwen endgame targets: 140%+ Effect Hit Rate, as much SPD as practical (160+ is a common high-speed target), 4000+ ATK in combat with full buffs, 3000+ HP and 900+ DEF.",
+      "Light Cone order: Those Many Springs S1 > Lies Dance on the Breeze S1 > Eyes of the Prey S5 > Resolution Shines As Pearls of Sweat S1. Before the Tutorial Mission Starts is a specialist Energy option when its DEF-reduction condition is met.",
+      "Jiaoqiu's Ultimate increases Ultimate DMG taken by enemies, so he is particularly valuable to Acheron and Ultimate-focused damage dealers."
+    ]
+  }
+}

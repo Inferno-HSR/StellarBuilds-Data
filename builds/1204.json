@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1204",
+  "name": "Jing Yuan",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "115",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "109",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 3
+      },
+      {
+        "setId": "115",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "109",
+        "pieces": 2,
+        "priority": 5
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 6
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "318",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "314",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "315",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "309",
+        "pieces": 2,
+        "priority": 5
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "PLANAR_SPHERE": "LIGHTNING_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23010",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21060",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21034",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21020",
+        "priority": 4
+      },
+      {
+        "lightConeId": "23000",
+        "priority": 5
+      },
+      {
+        "lightConeId": "24004",
+        "priority": 6
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3000.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "DEF",
+        "target": 900.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "ATK",
+        "target": 3000.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 80.0,
+        "minTarget": 70.0,
+        "maxTarget": 90.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 160.0,
+        "minTarget": 140.0,
+        "maxTarget": 180.0,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "condition": "ENDGAME"
+      }
+    ],
+    "notes": [
+      "Prydwen's current relic ranking lists The Ashblazing Grand Duke (4-piece) first, followed by Band of Sizzling Thunder (4-piece). Scholar Lost in Erudition is another option.",
+      "Prydwen planar ranking: The Wondrous BananAmusement Park first, followed by Izumo Gensei and Takama Divine Realm and Duran, Dynasty of Running Wolves. Inert Salsotto and Rutilant Arena are further alternatives.",
+      "Prydwen main stats: CRIT Rate >= CRIT DMG body; SPD >= ATK% feet; Lightning DMG > ATK% sphere; ATK% rope. The profile selects CRIT Rate, SPD, Lightning DMG and ATK%.",
+      "Prydwen substat priority: SPD (until breakpoint to make a -1 SPD setup work) > CRIT Rate = CRIT DMG > ATK%. Tune Jing Yuan's SPD relative to the action-advancing support; do not treat 134 SPD as universal if using a -1 setup.",
+      "Light Cone order has changed in current Prydwen data: A Star That Lights the Night S1 > Life Should Be Cast to Flames S1 > Before Dawn S1 > A Dream Scented in Wheat S5 > Today Is Another Peaceful Day S5 > Geniuses' Repose S5.",
+      "The first two Light Cones in the current Prydwen ranking (A Star That Lights the Night and Life Should Be Cast to Flames) are absent from your uploaded light_cones.json, so they are not included as IDs here. Before Dawn is the highest-ranked cone currently present in your local database.",
+      "Jing Yuan's build is tuned around Lightning-Lord follow-up attacks. Sunday or another action advancer changes the preferred SPD tuning; prioritize CRIT and ATK after reaching the required team breakpoint."
+    ]
+  }
+}

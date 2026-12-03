@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1410",
+  "name": "Hysilens",
+  "role": "SUB_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "116",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "105",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "116",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "109",
+        "pieces": 2,
+        "priority": 5
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "322",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "311",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "301",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "mainStats": {
+      "BODY": "EFFECT_HIT_RATE",
+      "FEET": "ATK_PERCENT",
+      "PLANAR_SPHERE": "PHYSICAL_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "EFFECT_HIT_RATE",
+      "SPD",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23047",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23022",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21001",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21008",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21041",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "ATK",
+        "target": 3250.0,
+        "minTarget": 3000.0,
+        "maxTarget": 3500.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "HP",
+        "target": 3000.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "DEF",
+        "target": 900.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "SPD",
+        "target": 134.0,
+        "condition": "ENDGAME"
+      },
+      {
+        "stat": "EFFECT_HIT_RATE",
+        "target": 120.0,
+        "condition": "ENDGAME"
+      }
+    ],
+    "notes": [
+      "Prydwen ranks Prisoner in Deep Confinement (4-piece) first; it is Hysilens' go-to DoT set and its DEF Shred is easily maxed out because she applies multiple DoT types.",
+      "Champion of Streetwise Boxing (4-piece) is a temporary alternative while farming a complete Prisoner set. Prydwen also lists 2-piece combinations as interim options.",
+      "Prydwen planar ranking: Revelry by the Sea first, followed by Firmament Frontline: Glamoth and Space Sealing Station. Glamoth and SSS are listed as alternatives when Effect Hit Rate requirements are already met.",
+      "Prydwen main stats: Effect Hit Rate = ATK% body; ATK% >= SPD feet; Physical DMG = ATK% sphere; ATK% > Energy Regeneration Rate rope. This profile selects EHR, ATK%, Physical DMG and ATK%.",
+      "Prydwen substat priority: Effect Hit Rate to 120% > SPD to desired breakpoint > ATK%. The 120% EHR target is essential for consistent debuff application.",
+      "Prydwen endgame targets: 3000-3500+ ATK, 3000+ HP, 900+ DEF, 134 / 160 SPD and 120% Effect Hit Rate.",
+      "Light Cone ranking begins Why Does the Ocean Sing S1, then Reforged Remembrance S1. Good Night and Sleep Well S5 and It's Showtime S5 are lower alternatives; Eyes of the Prey is also a useful EHR option."
+    ]
+  }
+}
