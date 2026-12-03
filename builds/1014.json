@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1014",
+  "name": "Saber",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "126",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "126",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "110",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "120",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "328",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "314",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_DAMAGE",
+      "FEET": "SPD",
+      "SPHERE": "WIND_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23045",
+        "priority": 1
+      },
+      {
+        "lightConeId": "24000",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23044",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21058",
+        "priority": 4
+      },
+      {
+        "lightConeId": "21012",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3300.0,
+        "minTarget": 3300.0
+      },
+      {
+        "stat": "DEF",
+        "target": 1000.0,
+        "minTarget": 1000.0
+      },
+      {
+        "stat": "ATK",
+        "target": 2800.0,
+        "minTarget": 2600.0,
+        "maxTarget": 3000.0
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 100.0,
+        "minTarget": 100.0,
+        "condition": "IN_COMBAT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 165.0,
+        "minTarget": 150.0,
+        "maxTarget": 180.0
+      },
+      {
+        "stat": "SPD",
+        "target": 135.0,
+        "minTarget": 135.0
+      }
+    ],
+    "notes": [
+      "Wavestrider Captain (4-piece) is the highest-ranked relic set when teammates can target Saber with their Skills. Scholar Lost in Erudition (4-piece) is the more consistent alternative. If full sets have poor substats, mix 2-piece Wavestrider, Eagle of Twilight Line, and The Wind-Soaring Valorous.",
+      "Cosmic Life Sciences Institute is Prydwen's top planar set. Izumo Gensei and Takama Divine Realm is a strong alternative specifically when paired with Gilgamesh; Inert Salsotto is a general option.",
+      "Main stats: CRIT DMG > CRIT Rate body, SPD >= ATK% feet, Wind DMG = ATK% sphere, ATK% rope. This profile selects CRIT DMG, SPD, Wind DMG, ATK%.",
+      "Substats: SPD until desired breakpoint, then CRIT Rate and CRIT DMG equally, followed by ATK%. Prydwen's endgame targets are 3,300+ HP, 1,000+ DEF, 2,600–3,000+ ATK, 100% in-combat CRIT Rate, 150–180%+ CRIT DMG, and 135 base SPD or 1 SPD faster than the action-advancing support.",
+      "Light Cone order follows Prydwen: A Thankless Coronation, I Am As You Behold, On the Fall of an Aeon, Thus Burns the Dawn, and A Trail of Bygone Blood. I Am As You Behold is not in the uploaded local Light Cone database and has been omitted from the selectable list pending a verified ID; the remaining entries are mapped locally.",
+      "Saber's Ultimate costs 360 Energy. Energy restoration and action-advance support choices strongly affect her practical speed and rotation."
+    ]
+  }
+}

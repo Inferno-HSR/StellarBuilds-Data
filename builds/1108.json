@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1108",
+  "name": "Sampo",
+  "role": "SUB_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "116",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "110",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "116",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "117",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "322",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "311",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "303",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "301",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "EFFECT_HIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "WIND_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "EFFECT_HIT_RATE",
+      "ATK_PERCENT",
+      "BREAK_EFFECT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23043",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21001",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21008",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21015",
+        "priority": 4
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3000.0,
+        "minTarget": 3000.0
+      },
+      {
+        "stat": "DEF",
+        "target": 850.0,
+        "minTarget": 800.0,
+        "maxTarget": 900.0
+      },
+      {
+        "stat": "ATK",
+        "target": 3000.0,
+        "minTarget": 2800.0,
+        "maxTarget": 3200.0
+      },
+      {
+        "stat": "SPD",
+        "target": 143.0,
+        "minTarget": 143.0
+      },
+      {
+        "stat": "EFFECT_HIT_RATE",
+        "target": 75.0,
+        "minTarget": 67.0,
+        "maxTarget": 80.0
+      }
+    ],
+    "notes": [
+      "Prisoner in Deep Confinement (4-piece) is the top relic set. Eagle of Twilight Line (4-piece) is a close alternative for action advance; mixed 2-piece bonuses from Pioneer Diver of Dead Waters, Musketeer of Wild Wheat, Prisoner, and The Wind-Soaring Valorous are acceptable if substats are better.",
+      "Revelry by the Sea is the top planar set for DoT units, with its stronger DoT bonus requiring 3,600 ATK. Firmament Frontline: Glamoth is a strong alternative at 135/160 SPD; Pan-Cosmic Commercial Enterprise and Space Sealing Station are further options.",
+      "Main stats: Effect Hit Rate or ATK% body, SPD feet, Wind DMG or ATK% sphere, ATK% rope. This profile selects Effect Hit Rate, SPD, Wind DMG, ATK%.",
+      "Reach at least 67% Effect Hit Rate for reliable DoT Vulnerability application; 67–80% is Prydwen's recommended range. SPD breakpoint target: 143 recommended (134/160 are alternatives).",
+      "Endgame targets: 3,000+ HP, 800–900+ DEF, 2,800–3,200+ ATK, 143 SPD, and 67–80% Effect Hit Rate.",
+      "Light Cone ranking follows Prydwen: Lies Dance on the Breeze, Good Night and Sleep Well, Eyes of the Prey, and Resolution Shines As Pearls of Sweat."
+    ]
+  }
+}

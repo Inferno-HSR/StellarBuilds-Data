@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1102",
+  "name": "Seele",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "108",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "108",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "122",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "309",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "311",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "314",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "ATK_PERCENT",
+      "SPHERE": "QUANTUM_DMG",
+      "LINK_ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT",
+      "SPD"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23046",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23001",
+        "priority": 2
+      },
+      {
+        "lightConeId": "24001",
+        "priority": 3
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 2900.0,
+        "minTarget": 2800.0,
+        "maxTarget": 3000.0
+      },
+      {
+        "stat": "DEF",
+        "target": 850.0,
+        "minTarget": 800.0,
+        "maxTarget": 900.0
+      },
+      {
+        "stat": "ATK",
+        "target": 3100.0,
+        "minTarget": 2900.0,
+        "maxTarget": 3300.0
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 80.0,
+        "minTarget": 80.0
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 160.0,
+        "minTarget": 160.0
+      },
+      {
+        "stat": "SPD",
+        "target": 115.0,
+        "minTarget": 115.0
+      }
+    ],
+    "notes": [
+      "Genius of Brilliant Stars (4-piece) is the best relic set, especially against Quantum-weak enemies, where its DEF ignore is maximized. Scholar Lost in Erudition is a general alternative; 2-piece mixes are acceptable when their substats are significantly better.",
+      "Rutilant Arena is the default planar choice. Firmament Frontline: Glamoth, Inert Salsotto, and Izumo Gensei and Takama Divine Realm are alternatives depending on team and stat balance.",
+      "Main stats: CRIT Rate body, ATK% feet, Quantum DMG sphere, ATK% rope. Energy Regeneration Rate rope is a possible alternative if rotation needs it.",
+      "Prioritize CRIT Rate = CRIT DMG, then ATK%, then SPD. Prydwen's endgame targets: 2,800–3,000+ HP, 800–900+ DEF, 2,900–3,300+ ATK, 80%+ CRIT Rate, 160%+ CRIT DMG, and 115 base SPD. Seele gains substantial SPD from her Skill, so ATK% boots are selected for the standard build.",
+      "Light Cone ranking follows Prydwen's updated list: The Hell Where Ideals Burn (requires Sparkle and a team with 6+ maximum Skill Points), In the Night, and Cruising in the Stellar Sea."
+    ]
+  }
+}
