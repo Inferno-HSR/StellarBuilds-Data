@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1221",
+  "name": "Yunli",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "120",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "124",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "115",
+        "pieces": 4,
+        "priority": 3
+      },
+      {
+        "setId": "115",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "105",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "122",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "116",
+        "pieces": 2,
+        "priority": 4
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "315",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "ATK_PERCENT",
+      "SPHERE": "PHYSICAL_DMG",
+      "ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23030",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23044",
+        "priority": 2
+      },
+      {
+        "lightConeId": "23009",
+        "priority": 3
+      },
+      {
+        "lightConeId": "23015",
+        "priority": 4
+      },
+      {
+        "lightConeId": "23002",
+        "priority": 5
+      },
+      {
+        "lightConeId": "24000",
+        "priority": 6
+      },
+      {
+        "lightConeId": "21019",
+        "priority": 7
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 3400,
+        "minTarget": 3400,
+        "maxTarget": 4000,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 850,
+        "minTarget": 800,
+        "maxTarget": 1000,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ATK",
+        "target": 3300,
+        "minTarget": 3200,
+        "maxTarget": 3400,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 95,
+        "minTarget": 90,
+        "maxTarget": 100,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 110,
+        "minTarget": 100,
+        "maxTarget": 120,
+        "condition": "PRE_COMBAT_PERCENT"
+      }
+    ],
+    "notes": [
+      "Yunli is a counter-focused DPS and does not want SPD; use ATK% feet and invest in CRIT Rate, CRIT DMG and ATK%.",
+      "The Wind-Soaring Valorous 4pc is her best relic set. Poet of Mourning Collapse is a strong no-Speed specialist alternative; Ashblazing Grand Duke is another option.",
+      "Inert Salsotto is the consistent planar choice; Duran, Dynasty of Running Wolves has higher damage potential with ramp-up and enough follow-up attacks.",
+      "Aim for 90–100% CRIT Rate and 100–120% CRIT DMG before her Ultimate's CRIT DMG bonus, plus 3200–3400+ ATK.",
+      "Dance at Sunset is her signature and improves aggro, which is important because being attacked fuels her counters and Energy. Lynx can help increase aggro if the signature is unavailable.",
+      "Time her Ultimate just before an enemy acts to trigger Intuit: Cull rather than letting Parry expire after an ally turn."
+    ]
+  }
+}

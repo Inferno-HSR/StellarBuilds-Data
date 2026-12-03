@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1207",
+  "name": "Yukong",
+  "role": "SUPPORT",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "114",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "121",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "130",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "125",
+        "pieces": 2,
+        "priority": 2
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "310",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "302",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "312",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "317",
+        "pieces": 2,
+        "priority": 4
+      },
+      {
+        "setId": "306",
+        "pieces": 2,
+        "priority": 5
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_RATE",
+      "FEET": "SPD",
+      "SPHERE": "IMAGINARY_DMG",
+      "ROPE": "ENERGY_REGEN"
+    },
+    "substatPriority": [
+      "SPD",
+      "HP_PERCENT",
+      "DEF_PERCENT",
+      "EFFECT_RES"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "21004",
+        "priority": 1
+      },
+      {
+        "lightConeId": "23003",
+        "priority": 2
+      },
+      {
+        "lightConeId": "20012",
+        "priority": 3
+      },
+      {
+        "lightConeId": "21011",
+        "priority": 4
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 4100,
+        "minTarget": 3700,
+        "maxTarget": 4500,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 1000,
+        "minTarget": 700,
+        "maxTarget": 1300,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ENERGY_REGEN",
+        "target": 119.44,
+        "minTarget": 119.44,
+        "maxTarget": 130,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "EFFECT_RES",
+        "target": 30,
+        "minTarget": 30,
+        "maxTarget": 50,
+        "condition": "BROKEN_KEEL_PERCENT"
+      }
+    ],
+    "notes": [
+      "Tune Yukong's SPD to act immediately before the main DPS; Prydwen recommends her to be 1–2 SPD slower than the sustain.",
+      "Prioritize enough SPD for the team rotation, then HP%, DEF% and Effect RES to keep her alive. Aim for 3700–4500 HP and 700–1300 DEF.",
+      "Use Broken Keel only when reaching at least 30% Effect RES. Fleet is useful for ATK-scaling teams; Penacony is a specialist option for Imaginary teams.",
+      "Main stats can flex: CRIT Rate or CRIT DMG body, SPD or ATK% feet, Imaginary DMG or ATK% sphere, and Energy Regeneration or ATK% rope.",
+      "Memories of the Past is Prydwen's top Light Cone, followed by But the Battle Isn't Over and Meshing Cogs."
+    ]
+  }
+}

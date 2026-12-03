@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "characterId": "1209",
+  "name": "Yanqing",
+  "role": "MAIN_DPS",
+  "revision": 1,
+  "lastUpdated": "2026-12-03",
+  "recommendedBuild": {
+    "relicSets": [
+      {
+        "setId": "122",
+        "pieces": 4,
+        "priority": 1
+      },
+      {
+        "setId": "104",
+        "pieces": 4,
+        "priority": 2
+      },
+      {
+        "setId": "122",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "104",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "117",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "116",
+        "pieces": 2,
+        "priority": 3
+      },
+      {
+        "setId": "120",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "planarSets": [
+      {
+        "setId": "311",
+        "pieces": 2,
+        "priority": 1
+      },
+      {
+        "setId": "309",
+        "pieces": 2,
+        "priority": 2
+      },
+      {
+        "setId": "301",
+        "pieces": 2,
+        "priority": 3
+      }
+    ],
+    "mainStats": {
+      "BODY": "CRIT_DAMAGE",
+      "FEET": "SPD",
+      "SPHERE": "ICE_DMG",
+      "ROPE": "ATK_PERCENT"
+    },
+    "substatPriority": [
+      "SPD",
+      "CRIT_RATE",
+      "CRIT_DAMAGE",
+      "ATK_PERCENT"
+    ],
+    "lightCones": [
+      {
+        "lightConeId": "23001",
+        "priority": 1
+      },
+      {
+        "lightConeId": "21010",
+        "priority": 2
+      },
+      {
+        "lightConeId": "21003",
+        "priority": 3
+      },
+      {
+        "lightConeId": "24001",
+        "priority": 4
+      },
+      {
+        "lightConeId": "23012",
+        "priority": 5
+      }
+    ],
+    "statTargets": [
+      {
+        "stat": "HP",
+        "target": 2900,
+        "minTarget": 2800,
+        "maxTarget": 3000,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "DEF",
+        "target": 850,
+        "minTarget": 800,
+        "maxTarget": 900,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "ATK",
+        "target": 2700,
+        "minTarget": 2500,
+        "maxTarget": 2900,
+        "condition": "PRE_COMBAT"
+      },
+      {
+        "stat": "CRIT_RATE",
+        "target": 20,
+        "minTarget": 20,
+        "maxTarget": 20,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "CRIT_DAMAGE",
+        "target": 180,
+        "minTarget": 160,
+        "maxTarget": 200,
+        "condition": "PRE_COMBAT_PERCENT"
+      },
+      {
+        "stat": "SPD",
+        "target": 134,
+        "minTarget": 134,
+        "maxTarget": 143,
+        "condition": "BREAKPOINTS"
+      }
+    ],
+    "notes": [
+      "Yanqing gains up to 80% CRIT Rate from Soulsteel Sync and his Ultimate; keep pre-combat CRIT Rate around 20% to avoid wasting too many stats.",
+      "Prydwen's top relic set is Scholar Lost in Erudition 4pc, followed by Hunter of Glacial Forest 4pc. Mix 2pc bonuses when substats are substantially better.",
+      "Firmament Frontline: Glamoth assumes 135 SPD; Rutilant Arena and Space Sealing Station are alternatives.",
+      "A shielder is essential: damage to Yanqing's HP removes Soulsteel Sync. Aventurine or Gepard are strong options.",
+      "134 SPD is the recommended breakpoint; base-Speed Yanqing can work with a hyperspeed Sparkle or Bronya. Speed boots are the default, with ATK% as an alternative."
+    ]
+  }
+}
